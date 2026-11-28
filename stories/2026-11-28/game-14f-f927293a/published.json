@@ -1,0 +1,8 @@
+{
+ "01-post.jpg": {
+  "media_id": "18116282243132208",
+  "tags": [],
+  "note": "published WITHOUT tags (tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient\":false,\"error_user_title\":\"Cannot load user with a private profile or invalid u); collaborators invited: santateclabkb",
+  "at": "2026-11-28 16:03"
+ }
+}
