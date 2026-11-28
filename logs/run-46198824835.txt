@@ -1,0 +1,11 @@
+token account: bkbfanssv
+publishing quota: 34/50 used in the last 24 h, 16 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-14f-1f736b82/01-post.jpg
+published stories/2026-11-28/game-14f-1f736b82/01-post.jpg media=18143916382540916 tags=2 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-14f-e1c457f9/01-post.jpg
+published stories/2026-11-28/game-14f-e1c457f9/01-post.jpg media=18152000518491676 tags=1 collaborators invited: goriladeportess
+quota after run: usage 35 / 50, published this run: 2
+
+SUMMARY
+  stories/2026-11-28/game-14f-1f736b82/01-post.jpg: 2 tags 
+  stories/2026-11-28/game-14f-e1c457f9/01-post.jpg: 1 tags collaborators invited: goriladeportess
