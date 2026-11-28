@@ -1,0 +1,20 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U18 Femenino · Jornada 7\nClub FSB 43-13 La Paz Este\n\nClub FSB estuvo arriba todo el partido ante La Paz Este desde el triple de la #8, Diana Rivas, que abrió el marcador. Club FSB llegaba como favorito al 54 % en nuestra simulación, que proyectaba un 29-27, pero fue mucho más allá y sentenció con un parcial de 12-0 entre el tercer y el cuarto periodo. La Jugadora del Partido fue la #77, Camila Robles, de Club FSB, con 14 puntos y 11 rebotes, y por La Paz Este destacó la #12, Gianella Pérez, con 6 puntos y 12 rebotes. Con la victoria, Club FSB queda clasificado matemáticamente a playoffs.\n\nJugadora del Partido: Camila Robles (Club FSB) · 14 PTS · 11 REB · 0 AST · 23 EFF\nDestacada: Gianella Pérez (La Paz Este) · 6 PTS · 12 REB · 1 AST · 13 EFF\n\n#u18f #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "club_fsb",
+   "lapazeste_u18"
+  ],
+  "positions": {
+   "club_fsb": [
+    0.1667,
+    0.2741
+   ],
+   "lapazeste_u18": [
+    0.1954,
+    0.4
+   ]
+  }
+ }
+}
