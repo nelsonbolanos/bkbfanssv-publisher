@@ -1,0 +1,19 @@
+token account: bkbfanssv
+publishing quota: 26/50 used in the last 24 h, 24 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-14m-bc3a7b93/01-post.jpg
+published stories/2026-11-28/game-14m-bc3a7b93/01-post.jpg media=17919025626500283 tags=2 collaborators invited: santateclabkb
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-14m-d62e0c45/01-post.jpg
+01-post.jpg: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: tadeopz_","fbtrace_id":"AM1ydyPnlKp2JeM90JHvj40"}}); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-14m-d62e0c45/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-14m-d62e0c45/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-14m-d62e0c45/01-post.jpg
+  01-post.jpg: posted with 2 tags, without @tadeopz_
+published stories/2026-11-28/game-14m-d62e0c45/01-post.jpg media=18352112617252610 tags=2 published WITHOUT @tadeopz_ (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-28/game-18m-bab0f737/01-post.jpg
+published stories/2026-11-28/game-18m-bab0f737/01-post.jpg media=17895092346653207 tags=2 collaborators invited: santateclabkb
+quota after run: usage 28 / 50, published this run: 3
+
+SUMMARY
+  stories/2026-11-28/game-14m-bc3a7b93/01-post.jpg: 2 tags collaborators invited: santateclabkb
+  stories/2026-11-28/game-14m-d62e0c45/01-post.jpg: 2 tags published WITHOUT @tadeopz_ (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-11-28/game-18m-bab0f737/01-post.jpg: 2 tags collaborators invited: santateclabkb
