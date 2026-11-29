@@ -1,0 +1,8 @@
+token account: bkbfanssv
+publishing quota: 37/50 used in the last 24 h, 13 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-29/vivo-762bd74b/01-story.jpg
+published stories/2026-11-29/vivo-762bd74b/01-story.jpg media=18183647551447123 tags=1 
+quota after run: usage 37 / 50, published this run: 1
+
+SUMMARY
+  stories/2026-11-29/vivo-762bd74b/01-story.jpg: 1 tags 
