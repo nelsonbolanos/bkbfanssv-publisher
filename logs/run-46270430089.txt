@@ -1,0 +1,8 @@
+token account: bkbfanssv
+publishing quota: 31/50 used in the last 24 h, 19 left
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-29/previa-762bd74b/01-previa-bulldogs-tigres.mp4
+published stories/2026-11-29/previa-762bd74b/01-previa-bulldogs-tigres.mp4 media=17998720431048416 tags=1 
+quota after run: usage 31 / 50, published this run: 1
+
+SUMMARY
+  stories/2026-11-29/previa-762bd74b/01-previa-bulldogs-tigres.mp4: 1 tags 
