@@ -1,0 +1,16 @@
+token account: bkbfanssv
+publishing quota: 32/50 used in the last 24 h, 18 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-29/game-14m-6d1afdc1/01-post.jpg
+01-post.jpg: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: adrn_contre","fbtrace_id":"AIweHxAVyEKeP0rkWLCr4fL"}}); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-29/game-14m-6d1afdc1/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-29/game-14m-6d1afdc1/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-29/game-14m-6d1afdc1/01-post.jpg
+  01-post.jpg: posted with 2 tags, without @adrn_contre
+published stories/2026-11-29/game-14m-6d1afdc1/01-post.jpg media=18134560051702807 tags=2 published WITHOUT @adrn_contre (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: capitalinos503_bkb_club
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-29/game-14m-8823e089/01-post.jpg
+published stories/2026-11-29/game-14m-8823e089/01-post.jpg media=17990621117886750 tags=2 collaborators invited: sansalvadorbc
+quota after run: usage 31 / 50, published this run: 2
+
+SUMMARY
+  stories/2026-11-29/game-14m-6d1afdc1/01-post.jpg: 2 tags published WITHOUT @adrn_contre (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: capitalinos503_bkb_club
+  stories/2026-11-29/game-14m-8823e089/01-post.jpg: 2 tags collaborators invited: sansalvadorbc
