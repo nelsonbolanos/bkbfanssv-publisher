@@ -1,0 +1,23 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U18 Masculino · Jornada 7\nSivar Sports Academy 48-45 Santanecos B.C.\n\nSivar Sports Academy llegaba como favorito al 93 % en nuestra simulación, que proyectaba un 53-31, pero Santanecos B.C. le hizo pelear cada posesión hasta el final. Sivar mandó desde la primera canasta del #86, Francisco Salazar, y llegó a irse arriba por 14 en el tercer periodo. Santanecos reaccionó con un parcial de 17-8 en el último periodo, y el triple del #1, Jorge Hernández, a 8 segundos del final lo dejó a una posesión. Hernández, Jugador del Partido, firmó 18 puntos y 8 rebotes para Santanecos. Con el triunfo, Sivar alcanza la cima, donde comparte el primer lugar con otros cinco equipos, y sigue invicto con 6-0.\n\nJugador del Partido: Jorge Hernández (Santanecos B.C.) · 18 PTS · 8 REB · 1 AST · 20 EFF\nDestacado: Francisco Salazar (Sivar Sports Academy) · 12 PTS · 1 REB · 2 AST · 11 EFF\n\n#u18m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "sivarsportsacademy",
+   "santanecosbasketballclub"
+  ],
+  "positions": {
+   "sivarsportsacademy": [
+    0.2824,
+    0.2785
+   ],
+   "santanecosbasketballclub": [
+    0.2606,
+    0.4
+   ]
+  },
+  "collaborators": [
+   "sivarsportsacademy"
+  ]
+ }
+}
