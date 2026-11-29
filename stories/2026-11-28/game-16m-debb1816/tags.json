@@ -1,0 +1,23 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U16 Masculino · Jornada 7\nCojute 45-24 Don Bosco\n\nCojute abrió el marcador con una canasta de Oscar Campos (#8) y estuvo arriba todo el partido, impulsado por un parcial de 16-0 en el segundo periodo que lo despegó antes del descanso. Cojute llegaba como favorito al 97 % en nuestra simulación, que proyectaba un 73-16, pero Don Bosco compitió con orgullo y se quedó con el tercer periodo. Jonathan Rodríguez (#19) fue el Jugador del Partido por Cojute con 9 puntos y 8 rebotes, y por Don Bosco destacó Oscar Menjívar (#77) con 5 puntos y un triple. Con esta victoria, Cojute toma el liderato en solitario.\n\nJugador del Partido: Jonathan Rodríguez (Cojute) · 9 PTS · 8 REB · 3 AST · 22 EFF\nDestacado: Oscar Menjívar (Don Bosco) · 5 PTS · 0 REB · 0 AST · 5 EFF\n\n#u16m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "cojute_sub16",
+   "jonathan_28855"
+  ],
+  "positions": {
+   "cojute_sub16": [
+    0.1444,
+    0.2741
+   ],
+   "jonathan_28855": [
+    0.2722,
+    0.7077
+   ]
+  },
+  "collaborators": [
+   "cojute_sub16"
+  ]
+ }
+}
