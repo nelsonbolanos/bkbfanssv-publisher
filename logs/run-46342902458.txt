@@ -1,0 +1,5 @@
+video: 37.6 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["salvadorenas.bc", "capitalinasbc"], waiting for Instagram to process the video
+published reel media id: 17915630010578394
+API calls used: 9
