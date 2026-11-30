@@ -1,0 +1,5 @@
+video: 37.6 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["batanecas.bc"], waiting for Instagram to process the video
+published reel media id: 18116856641132169
+API calls used: 12
