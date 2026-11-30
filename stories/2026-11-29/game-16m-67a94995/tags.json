@@ -1,0 +1,28 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U16 Masculino · Jornada 7\nSivar Sports Academy 82-32 Sprtns\n\nSivar Sports Academy mandó desde la primera canasta del #15, Jefreey Menjívar, y nunca soltó el frente. Un parcial de 18-0 entre el cierre del primer periodo y el arranque del segundo abrió la brecha, y Sivar se fue al descanso con 32 puntos de ventaja. El #01, Cooper Tidwell, de Sivar, fue el Jugador del Partido con 43 puntos y 9 rebotes, mientras que por Sprtns destacó el #15, Marcelo Rodríguez, con 16 puntos y 5 rebotes. Con este triunfo, Sivar Sports Academy sigue invicto con 6-0.\n\nJugador del Partido: Cooper Tidwell (Sivar Sports Academy) · 43 PTS · 9 REB · 5 AST · 55 EFF\nDestacado: Marcelo Rodríguez (Sprtns) · 16 PTS · 5 REB · 1 AST · 11 EFF\n\n#u16m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "sivarsportsacademy",
+   "sprtns_basketball_sv",
+   "coopertidwell_01"
+  ],
+  "positions": {
+   "sivarsportsacademy": [
+    0.2824,
+    0.2785
+   ],
+   "sprtns_basketball_sv": [
+    0.1481,
+    0.4
+   ],
+   "coopertidwell_01": [
+    0.2722,
+    0.7077
+   ]
+  },
+  "collaborators": [
+   "sivarsportsacademy"
+  ]
+ }
+}
