@@ -1,22 +1,28 @@
 {
- "media_id": "18232597579333201",
- "at": "2026-11-30 14:02",
- "tags": 11,
- "web_tags_pending": [
-  {
-   "file": "images/u21m-j4-a/u21m-j4-a-07.jpg",
-   "tags": [
+  "media_id": "18232597579333201",
+  "at": "2026-11-30 14:02",
+  "tags": 11,
+  "web_tags_pending": [
     {
-     "username": "tigreselsalvador",
-     "x": 0.1367,
-     "y": 0.4
-    },
-    {
-     "username": "nxlsxn_sweeet11",
-     "x": 0.2722,
-     "y": 0.7077
+      "file": "images/u21m-j4-a/u21m-j4-a-07.jpg",
+      "tags": [
+        {
+          "username": "tigreselsalvador",
+          "x": 0.1367,
+          "y": 0.4
+        },
+        {
+          "username": "nxlsxn_sweeet11",
+          "x": 0.2722,
+          "y": 0.7077
+        }
+      ]
     }
-   ]
-  }
- ]
+  ],
+  "manual_web_tags": [
+    "tigreselsalvador"
+  ],
+  "manual_web_tags_skipped": [
+    "nxlsxn_sweeet11"
+  ]
 }
