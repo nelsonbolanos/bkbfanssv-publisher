@@ -1,0 +1,110 @@
+{
+ "01-points.mp4": {
+  "media_id": "18149685931582652",
+  "tags": [
+   "santaines.csi",
+   "wonderbasketballacademy",
+   "santateclabkb",
+   "sivarsportsacademy",
+   "batanecas.bc"
+  ],
+  "note": "",
+  "at": "2026-11-30 23:00"
+ },
+ "02-rebounds.mp4": {
+  "media_id": "17914515543478934",
+  "tags": [
+   "dragons.sub14fem",
+   "wonderbasketballacademy",
+   "capitalinos503_bkb_club",
+   "santanecosbasketballclub",
+   "santateclabkb"
+  ],
+  "note": "",
+  "at": "2026-11-30 23:01"
+ },
+ "03-assists.mp4": {
+  "media_id": "18079392707467455",
+  "tags": [
+   "santateclabkb",
+   "wonderbasketballacademy",
+   "dragons.sub14fem"
+  ],
+  "note": "published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
+  "at": "2026-11-30 23:01"
+ },
+ "04-steals.mp4": {
+  "media_id": "18018897803755554",
+  "tags": [
+   "santateclabkb",
+   "wonderbasketballacademy",
+   "goriladeportess",
+   "dragons.sub14fem"
+  ],
+  "note": "published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
+  "at": "2026-11-30 23:02"
+ },
+ "05-pointsThreeMade.mp4": {
+  "media_id": "18136172830670776",
+  "tags": [
+   "adfusalmo",
+   "santateclabkb",
+   "goriladeportess",
+   "dragons.sub14fem",
+   "santaanacitybasketballacademy"
+  ],
+  "note": "",
+  "at": "2026-11-30 23:03"
+ },
+ "06-blocks.mp4": {
+  "media_id": "18128329622313756",
+  "tags": [
+   "adfusalmo",
+   "santaines.csi",
+   "capitalinos503_bkb_club",
+   "batanecas.bc",
+   "sivarsportsacademy"
+  ],
+  "note": "",
+  "at": "2026-11-30 23:04"
+ },
+ "07-efficiency.mp4": {
+  "media_id": "18232526122336211",
+  "tags": [
+   "santateclabkb",
+   "sivarsportsacademy",
+   "goriladeportess",
+   "wonderbasketballacademy"
+  ],
+  "note": "published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
+  "at": "2026-11-30 23:05"
+ },
+ "08-sixth.mp4": {
+  "media_id": "18127266592725745",
+  "tags": [
+   "sivarsportsacademy",
+   "batanecas.bc",
+   "capitalinos503_bkb_club",
+   "aguilassonsonate2026"
+  ],
+  "note": "",
+  "at": "2026-11-30 23:06"
+ },
+ "09-dreamteam.mp4": {
+  "media_id": "17932323504430681",
+  "tags": [
+   "goriladeportess",
+   "batanecas.bc",
+   "santateclabkb",
+   "adfusalmo"
+  ],
+  "note": "published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
+  "at": "2026-11-30 23:07"
+ },
+ "10-top10.mp4": {
+  "media_id": "18107254862374284",
+  "tags": [],
+  "note": "published WITHOUT tags (tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient\":false,\"error_user_title\":\"Cannot load user with a private profile or invalid u)",
+  "at": "2026-11-30 23:08"
+ }
+}
