@@ -14,7 +14,7 @@ Music goes INSIDE the MP4 (the API has no music library). No location. Collabora
 (studio docs/handles.md), never on simulation posts; the club must accept the invite in the app; if Instagram
 rejects the parameter, publish.py retries once without it.
 
-Rules enforced: MP4 H.264 + AAC (audio required), 9:16, 3-90 s, 23-60 fps, <= 100 MB, cover JPEG.
+Rules enforced: MP4 H.264 + AAC (audio required), 9:16, 3 s-15 min, 23-60 fps, <= 100 MB, cover JPEG.
 The media check needs ffprobe; if it is missing (e.g. a runner without ffmpeg) only the size/extension are checked
 and Instagram does the rest.
 """
@@ -22,7 +22,7 @@ import json, os, shutil, subprocess
 
 import collab
 
-MIN_S, MAX_S = 3.0, 90.0
+MIN_S, MAX_S = 3.0, 900.0   # Instagram API: 3 s to 15 min (Reel Specifications, IG User Media)
 MAX_MB = 100
 ASPECT = 9 / 16
 
