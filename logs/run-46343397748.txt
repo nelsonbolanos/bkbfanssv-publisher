@@ -1,0 +1,5 @@
+video: 38.4 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["academia_onfire_"], waiting for Instagram to process the video
+published reel media id: 18111108716365478
+API calls used: 8
