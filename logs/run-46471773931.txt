@@ -1,0 +1,8 @@
+token account: bkbfanssv
+publishing quota: 41/50 used in the last 24 h, 9 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-11-30/aviso-tablas/01-aviso-tablas.jpg
+published stories/2026-11-30/aviso-tablas/01-aviso-tablas.jpg media=17939113983414857 tags=1 
+quota after run: usage 41 / 50, published this run: 1
+
+SUMMARY
+  stories/2026-11-30/aviso-tablas/01-aviso-tablas.jpg: 1 tags 
