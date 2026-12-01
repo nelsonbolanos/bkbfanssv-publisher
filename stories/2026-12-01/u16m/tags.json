@@ -1,0 +1,150 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@academia_onfire_",
+   "@sivarsportsacademy",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@santanecosbasketballclub"
+  ],
+  "players": [
+   "@derian_valenzuelaa"
+  ],
+  "no_handle": [],
+  "leader": "Derian Valenzuela",
+  "value": "251",
+  "title": "CAMPEÓN DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@capitalinos503_bkb_club",
+   "@goriladeportess",
+   "@santateclabkb"
+  ],
+  "players": [],
+  "no_handle": [
+   "Cecam"
+  ],
+  "leader": "David Rodríguez",
+  "value": "55",
+  "title": "REY DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@cojute_sub16",
+   "@academia_onfire_",
+   "@sansalvadorbc",
+   "@sivarsportsacademy",
+   "@goriladeportess"
+  ],
+  "players": [
+   "@jonathan_28855"
+  ],
+  "no_handle": [],
+  "leader": "Jonathan Rodríguez",
+  "value": "37",
+  "title": "REY DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@sivarsportsacademy",
+   "@aml_bkb_club",
+   "@cojute_sub16",
+   "@academia_onfire_"
+  ],
+  "players": [
+   "@coopertidwell_01"
+  ],
+  "no_handle": [],
+  "leader": "Cooper Tidwell",
+  "value": "36",
+  "title": "REY DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@cojute_sub16",
+   "@capitalinos503_bkb_club",
+   "@santanecosbasketballclub",
+   "@aml_bkb_club"
+  ],
+  "players": [
+   "@gabrielitooo.11"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Gabriel Gámez",
+  "value": "12",
+  "title": "REY DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@se7enbkbclub",
+   "@santateclabkb",
+   "@academia_onfire_",
+   "@bkb.elcambio"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Mathías Doratt",
+  "value": "17",
+  "title": "REY DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@academia_onfire_",
+   "@sivarsportsacademy",
+   "@cojute_sub16",
+   "@goriladeportess",
+   "@santateclabkb"
+  ],
+  "players": [
+   "@derian_valenzuelaa"
+  ],
+  "no_handle": [],
+  "leader": "Derian Valenzuela",
+  "value": "233",
+  "title": "REY DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@santanecosbasketballclub",
+   "@bkb.elcambio",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "leader": "Emilio Planas",
+  "value": "29",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@sivarsportsacademy",
+   "@capitalinos503_bkb_club",
+   "@santanecosbasketballclub",
+   "@academia_onfire_"
+  ],
+  "players": [
+   "@coopertidwell_01",
+   "@derian_valenzuelaa"
+  ],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@sivarsportsacademy",
+   "@capitalinos503_bkb_club",
+   "@santanecosbasketballclub",
+   "@academia_onfire_",
+   "@cojute_sub16",
+   "@santateclabkb"
+  ],
+  "players": [
+   "@coopertidwell_01",
+   "@derian_valenzuelaa",
+   "@jonathan_28855",
+   "@angel_wthx9"
+  ],
+  "title": "TOP 10 DE LA JORNADA"
+ }
+}

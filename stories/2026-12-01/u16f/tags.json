@@ -1,0 +1,156 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@wonderbasketballacademy",
+   "@goriladeportess",
+   "@santateclabkb"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Ivania Herrera",
+  "value": "160",
+  "title": "CAMPEONA DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@wonderbasketballacademy",
+   "@academia_onfire_",
+   "@goriladeportess",
+   "@sivarsportsacademy",
+   "@adfusalmo"
+  ],
+  "players": [
+   "@merlin.beatriz18"
+  ],
+  "no_handle": [],
+  "leader": "Beatriz Bolaños",
+  "value": "91",
+  "title": "REINA DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@salvadorenas.bc",
+   "@capitalinasbc",
+   "@goriladeportess",
+   "@santateclabkb"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Camila Espinoza",
+  "value": "26",
+  "title": "REINA DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@salvadorenas.bc",
+   "@capitalinasbc",
+   "@goriladeportess",
+   "@wonderbasketballacademy"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Ivania Herrera",
+  "value": "39",
+  "title": "REINA DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@adfusalmo",
+   "@santateclabkb",
+   "@goriladeportess"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer",
+   "Ravens San Julián"
+  ],
+  "leader": "Greidys Canales",
+  "value": "8",
+  "title": "REINA DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@academia_onfire_",
+   "@c.s.f.a._agape",
+   "@sivarsportsacademy",
+   "@wonderbasketballacademy"
+  ],
+  "players": [
+   "@saho____00"
+  ],
+  "no_handle": [],
+  "leader": "Sahori Cáceres",
+  "value": "21",
+  "title": "REINA DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@wonderbasketballacademy",
+   "@goriladeportess",
+   "@salvadorenas.bc",
+   "@capitalinasbc",
+   "@santateclabkb"
+  ],
+  "players": [
+   "@merlin.beatriz18"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Beatriz Bolaños",
+  "value": "209",
+  "title": "REINA DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@salvadorenas.bc",
+   "@capitalinasbc",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@sivarsportsacademy",
+   "@santanecosbasketballclub"
+  ],
+  "players": [],
+  "leader": "Fiorella Paredes",
+  "value": "17",
+  "title": "SEXTA REINA"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@wonderbasketballacademy",
+   "@goriladeportess",
+   "@salvadorenas.bc",
+   "@capitalinasbc",
+   "@sivarsportsacademy"
+  ],
+  "players": [
+   "@merlin.beatriz18",
+   "@stefanypss",
+   "@isamartinez9504"
+  ],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@wonderbasketballacademy",
+   "@goriladeportess",
+   "@salvadorenas.bc",
+   "@capitalinasbc",
+   "@sivarsportsacademy",
+   "@santateclabkb"
+  ],
+  "players": [
+   "@merlin.beatriz18",
+   "@stefanypss",
+   "@isamartinez9504",
+   "@sbssza_",
+   "@estrelladalila.13"
+  ],
+  "title": "TOP 10 DE LA JORNADA"
+ }
+}
