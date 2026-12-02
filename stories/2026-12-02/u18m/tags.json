@@ -1,0 +1,138 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@sub18.dragons",
+   "@adfusalmo",
+   "@apgbulldogs_sv",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Jorge Barrientos",
+  "value": "131",
+  "title": "CAMPEÓN DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@sprtns_basketball_sv",
+   "@bkb.elcambio",
+   "@nejapabc_",
+   "@lapazeste_u18",
+   "@se7enbkbclub"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Diego Rivas",
+  "value": "106",
+  "title": "REY DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@bkb.elcambio",
+   "@sprtns_basketball_sv",
+   "@apgbulldogs_sv",
+   "@sansalvadorbc",
+   "@goriladeportess"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Carlos Cortez",
+  "value": "33",
+  "title": "REY DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@sub18.dragons",
+   "@sansalvadorbc",
+   "@lapazeste_u18"
+  ],
+  "players": [],
+  "no_handle": [
+   "San Salvador Sur"
+  ],
+  "leader": "Yordy Lazo",
+  "value": "22",
+  "title": "REY DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@adfusalmo",
+   "@apgbulldogs_sv",
+   "@nejapabc_"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer",
+   "San Salvador Sur"
+  ],
+  "leader": "Lester Martínez",
+  "value": "17",
+  "title": "REY DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@se7enbkbclub",
+   "@sivarsportsacademy",
+   "@sprtns_basketball_sv",
+   "@bkb.elcambio",
+   "@nejapabc_"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Sebastián Morales",
+  "value": "20",
+  "title": "REY DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@sprtns_basketball_sv",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@adfusalmo",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Diego Rivas",
+  "value": "136",
+  "title": "REY DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@se7enbkbclub",
+   "@lapazeste_u18",
+   "@sansalvadorbc",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "leader": "Mathías Doratt",
+  "value": "11",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@adfusalmo",
+   "@lapazeste_u18",
+   "@goriladeportess",
+   "@sprtns_basketball_sv",
+   "@santanecosbasketballclub"
+  ],
+  "players": [],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@adfusalmo",
+   "@lapazeste_u18",
+   "@goriladeportess",
+   "@sprtns_basketball_sv",
+   "@santanecosbasketballclub",
+   "@santateclabkb",
+   "@apgbulldogs_sv",
+   "@bkb.elcambio"
+  ],
+  "players": [],
+  "title": "TOP 10 DE LA JORNADA"
+ }
+}
