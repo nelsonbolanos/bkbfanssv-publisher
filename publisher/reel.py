@@ -9,7 +9,9 @@ manifest.json:
  "share_to_feed": true,                       # optional, default true (reel also shows in the profile grid)
  "audio_name": "...",                         # optional name for the reel's original audio
  "tags": [{"username": "team"}],             # optional, public accounts only, max 20, no x/y for reels
- "collaborators": ["club"]}                   # optional Collab invite, max 3 usernames (no @); rules in collab.py
+ "collaborators": ["club"],                   # optional Collab invite, max 3 usernames (no @); rules in collab.py
+ "trial": "MANUAL"}                           # optional Trial Reel (shown only to non-followers): MANUAL = we graduate it
+                                              # in the app, SS_PERFORMANCE = Instagram graduates it if it performs
 Music goes INSIDE the MP4 (the API has no music library). No location. Collaborators: confirmed handles only
 (studio docs/handles.md), never on simulation posts; the club must accept the invite in the app; if Instagram
 rejects the parameter, publish.py retries once without it.
@@ -57,6 +59,11 @@ def check_manifest(m, root):
         err.append("share_to_feed must be true or false")
     if "collaborators" in m:
         err += collab.check(m["collaborators"])
+    if "trial" in m:
+        if m["trial"] not in ("MANUAL", "SS_PERFORMANCE"):
+            err.append(f"trial must be MANUAL or SS_PERFORMANCE, got {m['trial']!r}")
+        if m.get("collaborators"):
+            err.append("trial reels cannot have collaborators")
     for k in ("slides", "location_id"):
         if k in m:
             err.append(f"{k!r} is not supported for reels here")
@@ -145,8 +152,11 @@ def summary(info, size_bytes):
 
 def payload(m, base):
     """Container payload for POST /{ig-user-id}/media."""
-    p = {"media_type": "REELS", "video_url": f"{base}/{m['video']}", "caption": m["caption"],
-         "share_to_feed": "true" if m.get("share_to_feed", True) else "false"}
+    p = {"media_type": "REELS", "video_url": f"{base}/{m['video']}", "caption": m["caption"]}
+    if m.get("trial"):
+        p["trial_params"] = json.dumps({"graduation_strategy": m["trial"]})
+    else:
+        p["share_to_feed"] = "true" if m.get("share_to_feed", True) else "false"
     if m.get("cover"):
         p["cover_url"] = f"{base}/{m['cover']}"
     elif "thumb_offset_ms" in m:

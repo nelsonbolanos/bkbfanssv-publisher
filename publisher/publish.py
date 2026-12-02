@@ -212,7 +212,7 @@ def publish_reel(m):
     wait_finished(cid, tries=60, first_wait=20)   # video processing: up to ~10 min, polled every 10 s
     media = call("POST", f"{UID}/media_publish", {"creation_id": cid})["id"]
     print("published reel media id:", media)
-    json.dump({"media_id": media, "kind": "reel", "at": time.strftime("%Y-%m-%d %H:%M"), "tags": len(m.get("tags", [])),
+    json.dump({"media_id": media, "kind": "reel", "trial": m.get("trial"), "at": time.strftime("%Y-%m-%d %H:%M"), "tags": len(m.get("tags", [])),
                **collab_log(p)}, open(LOG, "w"), indent=1)
     if COLLAB_NOTE:
         print(f"SUMMARY: reel published WITHOUT collaborators ({COLLAB_NOTE})")
