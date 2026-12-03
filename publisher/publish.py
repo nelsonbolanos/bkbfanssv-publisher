@@ -21,7 +21,7 @@ retried once without them and published.json records "collaborators_dropped".
 Reels: a manifest with "kind": "reel" is published as a reel (video with its music inside the MP4); format and
 rules in publisher/reel.py. Same READY / published.json flow as a carousel.
 """
-import json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import hashlib, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import collab, reel
@@ -159,16 +159,25 @@ def wait_finished(cid, tries=30, first_wait=0):
     sys.exit(f"container {cid} not FINISHED after waiting")
 
 
-def wait_public(url, tries=24):
+def wait_public(url, tries=24, local=None):
+    """Wait until url answers 200. With local (repo path of the file) the served bytes must also equal it: a re-pushed
+    file under the same name is served stale by Pages until its deploy ends, and Instagram took the old slides once."""
+    want = hashlib.sha256(open(local, "rb").read()).hexdigest() if local and os.path.exists(local) else None
     for _ in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
-                if r.status == 200:
+            with urllib.request.urlopen(urllib.request.Request(url, method="GET" if want else "HEAD"), timeout=30) as r:
+                if r.status == 200 and (not want or hashlib.sha256(r.read()).hexdigest() == want):
                     return
         except urllib.error.HTTPError:
             pass
         time.sleep(10)
-    sys.exit(f"image not publicly reachable: {url}")
+    sys.exit(f"image not publicly reachable{' with the pushed content' if want else ''}: {url}")
+
+
+def slide_url(file):
+    """Public URL of a slide; ?v=<content hash> makes the CDN and Instagram fetch this exact version."""
+    v = hashlib.sha256(open(file, "rb").read()).hexdigest()[:12] if os.path.exists(file) else None
+    return f"{IMG}/{file}" + (f"?v={v}" if v else "")
 
 
 LOG = os.path.join(os.path.dirname(os.path.abspath(args[0])), "published.json")
@@ -225,7 +234,7 @@ if reel.is_reel(manifest):
 validate(manifest)
 children_payloads = []
 for s in manifest["slides"]:
-    p = {"image_url": f"{IMG}/{s['file']}", "is_carousel_item": "true"}
+    p = {"image_url": slide_url(s["file"]), "is_carousel_item": "true", "_file": s["file"]}
     tags = [{"username": t["username"].lstrip("@"), "x": round(t["x"], 4), "y": round(t["y"], 4)}
             for t in s.get("tags", [])]
     if tags:
@@ -246,7 +255,7 @@ if not (TOKEN and UID and IMG):
     sys.exit("IG_TOKEN, IG_USER_ID and IMAGE_BASE_URL must be set")
 
 for p in children_payloads:
-    wait_public(p["image_url"])
+    wait_public(p["image_url"], local=p.pop("_file"))
 print("all slides publicly reachable")
 # Oct 26 2026 (Nelson: fix the 2 biggest API consumers): image containers are ready almost at once, so the slides
 # are NOT polled one by one any more (that was ~1 status call per slide). The carousel container is created right
