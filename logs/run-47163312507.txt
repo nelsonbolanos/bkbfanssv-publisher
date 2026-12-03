@@ -1,0 +1,102 @@
+all slides publicly reachable
+slide 1/7 created
+slide 2/7 created
+slide 3/7 created
+slide 4/7 created
+slide 5/7 created
+slide 6/7 created
+slide 7/7 created
+published media id: 18420444532095366
+API calls used: 10
+all slides publicly reachable
+slide 1/6 created
+slide 2/6 created
+slide 3/6 created
+slide 4/6 created
+slide 5/6 created
+slide 6/6 created
+published media id: 18135296311870029
+API calls used: 9
+all slides publicly reachable
+slide 1/6 created
+slide 2/6 created
+slide 3/6 created
+slide 4/6 created
+slide 5/6 created
+slide 6/6 created
+published media id: 18123266219063595
+API calls used: 9
+all slides publicly reachable
+slide 1/6 created
+slide 2/6 created
+slide 3/6 created
+slide 4/6 created
+slide 5/6 created
+slide 6/6 created
+published media id: 18122603495041416
+API calls used: 9
+all slides publicly reachable
+slide 1/8 created
+slide 2/8 created
+slide 3/8 created
+slide 4/8 created
+slide 5/8 created
+slide 6/8 created
+slide 7/8 created
+slide 8/8 created
+published media id: 18155821417553393
+API calls used: 11
+all slides publicly reachable
+slide 1/6 created
+slide 2/6 created
+slide 3/6 created
+slide 4/6 created
+slide 5/6 created
+slide 6/6 created
+published media id: 18131796997860786
+API calls used: 9
+all slides publicly reachable
+slide 1/5 created
+slide 2/5 created
+slide 3/5 created
+slide 4/5 created
+slide 5/5 created
+published media id: 17981242044169042
+API calls used: 8
+all slides publicly reachable
+slide 1/4 created
+slide 2/4 created
+slide 3/4 created
+slide 4/4 created
+published media id: 17888133426628271
+API calls used: 7
+all slides publicly reachable
+slide 1/9 created
+slide 2/9 created
+slide 3/9 created
+slide 4/9 created
+slide 5/9 created
+slide 6/9 created
+slide 7/9 created
+slide 8/9 created
+slide 9/9 created
+published media id: 18111422503968214
+API calls used: 12
+all slides publicly reachable
+slide 1/5 created
+slide 2/5 created
+slide 3/5 created
+slide 4/5 created
+slide 5/5 created
+published media id: 18123097661061124
+API calls used: 8
+all slides publicly reachable
+slide 1/7 created
+slide 2/7 created
+slide 3/7 created
+slide 4/7 created
+slide 5/7 created
+slide 6/7 created
+slide 7/7 created
+published media id: 18016348277768365
+API calls used: 10
