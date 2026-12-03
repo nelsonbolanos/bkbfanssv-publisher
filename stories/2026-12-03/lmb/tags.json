@@ -1,0 +1,56 @@
+{
+ "08-sixth.mp4": {
+  "handles": [
+   "@metapanbcoficial",
+   "@santa_anab.c_oficial",
+   "@lobosbkblmb",
+   "@lmb_elsalvador"
+  ],
+  "players": [],
+  "leader": "Edwin Cornejo",
+  "value": "7.0",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@metapanbcoficial",
+   "@lobosbkblmb",
+   "@santa_anab.c_oficial",
+   "@lmb_elsalvador"
+  ],
+  "players": [
+   "@chiquiton_7",
+   "@montavious22",
+   "@leandrewknight"
+  ],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@metapanbcoficial",
+   "@lobosbkblmb",
+   "@santa_anab.c_oficial",
+   "@lmb_elsalvador"
+  ],
+  "players": [
+   "@chiquiton_7",
+   "@montavious22",
+   "@leandrewknight",
+   "@iamdarnelljohnson"
+  ],
+  "title": "TOP 10 DE LA JORNADA"
+ },
+ "11-top10-sv.mp4": {
+  "handles": [
+   "@metapanbcoficial",
+   "@lobosbkblmb",
+   "@santa_anab.c_oficial",
+   "@lmb_elsalvador"
+  ],
+  "players": [
+   "@chiquiton_7",
+   "@montavious22"
+  ],
+  "title": "TOP 10 SALVADOREÑOS DE LA SEMANA"
+ }
+}
