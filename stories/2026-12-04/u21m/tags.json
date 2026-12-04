@@ -1,0 +1,140 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@salvadorenos_bc_fans",
+   "@apgbulldogs_sv",
+   "@nejapabc_",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Brujos de Izalco",
+   "Santiagueño B.C."
+  ],
+  "leader": "Josué Elías",
+  "value": "102",
+  "title": "CAMPEÓN DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@capitalinos503_bkb_club",
+   "@nejapabc_",
+   "@se7enbkbclub",
+   "@salvadorenos_bc_fans",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Cougars"
+  ],
+  "leader": "David Rodríguez",
+  "value": "62",
+  "title": "REY DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@sansalvadorbc",
+   "@nejapabc_",
+   "@santateclabkb",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Cougars"
+  ],
+  "leader": "Luis Guerrero",
+  "value": "32",
+  "title": "REY DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@sansalvadorbc",
+   "@se7enbkbclub",
+   "@tigreselsalvador",
+   "@sub21_fesabal"
+  ],
+  "players": [
+   "@fej_perdomo"
+  ],
+  "no_handle": [
+   "Biomedical BKB",
+   "Brujos de Izalco"
+  ],
+  "leader": "Fernando Perdomo",
+  "value": "24",
+  "title": "REY DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@nejapabc_",
+   "@santanecosbasketballclub",
+   "@santateclabkb",
+   "@apgbulldogs_sv",
+   "@adfusalmo",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Alexander Ayala",
+  "value": "14",
+  "title": "REY DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@salvadorenos_bc_fans",
+   "@nejapabc_",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Academia Duke",
+   "Bulldogs",
+   "El Origen B.C."
+  ],
+  "leader": "Dennis  Lara",
+  "value": "11",
+  "title": "REY DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@nejapabc_",
+   "@capitalinos503_bkb_club",
+   "@sansalvadorbc",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Brujos de Izalco"
+  ],
+  "leader": "Diego Hernández",
+  "value": "131",
+  "title": "REY DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "leader": "Ronny Alférez",
+  "value": "12",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@sub21_fesabal"
+  ],
+  "players": [
+   "@nxlsxn_sweeet11"
+  ],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@sub21_fesabal"
+  ],
+  "players": [
+   "@nxlsxn_sweeet11"
+  ],
+  "title": "TOP 10 DE LA JORNADA"
+ }
+}
