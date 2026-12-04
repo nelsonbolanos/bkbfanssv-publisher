@@ -1,0 +1,50 @@
+token account: bkbfanssv
+publishing quota: 11/50 used in the last 24 h, 39 left
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/01-points.mp4
+published stories/2026-12-04/u21m/01-points.mp4 media=17986342569136984 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/02-rebounds.mp4
+published stories/2026-12-04/u21m/02-rebounds.mp4 media=17915834580303739 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/03-assists.mp4
+published stories/2026-12-04/u21m/03-assists.mp4 media=18070605344532514 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/04-steals.mp4
+04-steals.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: fej_perdomo","fbtrace_id":"AB_svq0HhEud0xb7YrovfMS"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/04-steals.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/04-steals.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/04-steals.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/04-steals.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/04-steals.mp4
+  04-steals.mp4: posted with 4 tags, without @fej_perdomo
+published stories/2026-12-04/u21m/04-steals.mp4 media=17993513043092667 tags=4 published WITHOUT @fej_perdomo (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/05-pointsThreeMade.mp4
+published stories/2026-12-04/u21m/05-pointsThreeMade.mp4 media=18353656765254135 tags=6 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/06-blocks.mp4
+published stories/2026-12-04/u21m/06-blocks.mp4 media=18129741710481922 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/07-efficiency.mp4
+published stories/2026-12-04/u21m/07-efficiency.mp4 media=18134349928849067 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/08-sixth.mp4
+published stories/2026-12-04/u21m/08-sixth.mp4 media=18124585033985159 tags=1 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/09-dreamteam.mp4
+09-dreamteam.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: nxlsxn_sweeet11","fbtrace_id":"AJ2uHwwvTzVGJF3-rCzZfOi"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/09-dreamteam.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/09-dreamteam.mp4
+  09-dreamteam.mp4: posted with 1 tags, without @nxlsxn_sweeet11
+published stories/2026-12-04/u21m/09-dreamteam.mp4 media=18107835806573611 tags=1 published WITHOUT @nxlsxn_sweeet11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/10-top10.mp4
+10-top10.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: nxlsxn_sweeet11","fbtrace_id":"AQ1pV4Cijl6IzM24P0-gvt3"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-04/u21m/10-top10.mp4
+  10-top10.mp4: posted with 1 tags, without @nxlsxn_sweeet11
+published stories/2026-12-04/u21m/10-top10.mp4 media=18122533961281776 tags=1 published WITHOUT @nxlsxn_sweeet11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+quota after run: usage 16 / 50, published this run: 10
+
+SUMMARY
+  stories/2026-12-04/u21m/01-points.mp4: 4 tags 
+  stories/2026-12-04/u21m/02-rebounds.mp4: 5 tags 
+  stories/2026-12-04/u21m/03-assists.mp4: 4 tags 
+  stories/2026-12-04/u21m/04-steals.mp4: 4 tags published WITHOUT @fej_perdomo (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-04/u21m/05-pointsThreeMade.mp4: 6 tags 
+  stories/2026-12-04/u21m/06-blocks.mp4: 3 tags 
+  stories/2026-12-04/u21m/07-efficiency.mp4: 4 tags 
+  stories/2026-12-04/u21m/08-sixth.mp4: 1 tags 
+  stories/2026-12-04/u21m/09-dreamteam.mp4: 1 tags published WITHOUT @nxlsxn_sweeet11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-04/u21m/10-top10.mp4: 1 tags published WITHOUT @nxlsxn_sweeet11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
