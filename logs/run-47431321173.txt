@@ -1,0 +1,4 @@
+video: 13.0 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, waiting for Instagram to process the video
+container 17901688026613866 not FINISHED after waiting
