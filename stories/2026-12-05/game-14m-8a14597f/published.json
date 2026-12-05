@@ -1,11 +1,14 @@
 {
- "01-post.jpg": {
-  "media_id": "18132611968882685",
-  "tags": [
-   "academiaballers_bkb",
-   "sivarsportsacademy"
-  ],
-  "note": "published WITHOUT @alexttv.sg (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient); collaborators invited: academiaballers_bkb",
-  "at": "2026-12-05 17:53"
- }
+  "01-post.jpg": {
+    "media_id": "18132611968882685",
+    "tags": [
+      "academiaballers_bkb",
+      "sivarsportsacademy"
+    ],
+    "note": "published WITHOUT @alexttv.sg (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient); collaborators invited: academiaballers_bkb",
+    "at": "2026-12-05 17:53",
+    "manual_web_tags": [
+      "alexttv.sg"
+    ]
+  }
 }
