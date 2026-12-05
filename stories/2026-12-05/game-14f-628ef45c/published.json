@@ -1,11 +1,14 @@
 {
- "01-post.jpg": {
-  "media_id": "18203092795385920",
-  "tags": [
-   "capitalinos503_bkb_club",
-   "santateclabkb"
-  ],
-  "note": "published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient); collaborators invited: capitalinos503_bkb_club",
-  "at": "2026-12-05 15:33"
- }
+  "01-post.jpg": {
+    "media_id": "18203092795385920",
+    "tags": [
+      "capitalinos503_bkb_club",
+      "santateclabkb"
+    ],
+    "note": "published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient); collaborators invited: capitalinos503_bkb_club",
+    "at": "2026-12-05 15:33",
+    "manual_web_tags": [
+      "vale_12._13"
+    ]
+  }
 }
