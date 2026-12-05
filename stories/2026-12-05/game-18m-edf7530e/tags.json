@@ -1,0 +1,20 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U18 Masculino · Jornada 8\nEl Cambio B.C. 40-30 Seven\n\nSeven pegó primero, pero El Cambio B.C. respondió con un parcial de 11-0 en el primer periodo, en el que una canasta del #24, Anderson Clemente, lo puso al frente de forma definitiva. El Cambio llegaba como favorito al 97 % en nuestra simulación, que proyectaba un 58-28, pero Seven nunca bajó los brazos, ganó el último periodo y recortó una desventaja que llegó a ser de 16. Clemente fue el Jugador del Partido con 6 puntos y 10 rebotes, mientras que en Seven brilló el #9, Thiago Hernández, con 17 puntos. Con el triunfo, El Cambio alcanza la cima y comparte el primer lugar con otros dos equipos.\n\nJugador del Partido: Anderson Clemente (El Cambio B.C.) · 6 PTS · 10 REB · 0 AST · 10 EFF\nDestacado: Thiago Hernández (Seven) · 17 PTS · 3 REB · 0 AST · 7 EFF\n\n#u18m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "bkb.elcambio",
+   "se7enbkbclub"
+  ],
+  "positions": {
+   "bkb.elcambio": [
+    0.2356,
+    0.2741
+   ],
+   "se7enbkbclub": [
+    0.1315,
+    0.4
+   ]
+  }
+ }
+}
