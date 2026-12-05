@@ -1,0 +1,25 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "La acción de la Liga Mayor de Baloncesto 🏀 @lmb_elsalvador\n\nFINAL · Liga Mayor Masculino\nMetapán 70-68 Santa Ana\n\nSanta Ana llegó a mandar por 9 en el primer periodo, pero Metapán respondió con un parcial de 13-0 y vino un duelo de 11 cambios de ventaja. Santa Ana, que perdió por expulsión a su #27, Salvador Gross, en el tercer periodo, llegó al último arriba 61-54. Metapán remontó en el cierre: el triple del #3, Lee Vazquez, empató 68-68 a 1:30 del final y la canasta del #17, Edwin Cornejo, a 56 segundos, le dio la victoria. El Jugador del Partido fue el #10, Darnell Johnson, de Santa Ana, con 23 puntos y 14 rebotes. Metapán defiende el liderato ante un rival de la parte alta y suma 26 victorias seguidas.\n\nJugador del Partido: Darnell Johnson (Santa Ana) · 23 PTS · 14 REB · 8 AST · 33 EFF\n\n#ligamayor #lmb #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "metapanbcoficial",
+   "santa_anab.c_oficial",
+   "iamdarnelljohnson"
+  ],
+  "positions": {
+   "metapanbcoficial": [
+    0.1667,
+    0.2741
+   ],
+   "santa_anab.c_oficial": [
+    0.1861,
+    0.4
+   ],
+   "iamdarnelljohnson": [
+    0.7093,
+    0.7259
+   ]
+  }
+ }
+}
