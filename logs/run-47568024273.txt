@@ -1,0 +1,8 @@
+token account: bkbfanssv
+publishing quota: 31/50 used in the last 24 h, 19 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-18m-c488f53a/01-post.jpg
+published stories/2026-12-05/game-18m-c488f53a/01-post.jpg media=18019619321969759 tags=2 collaborators invited: sivarsportsacademy
+quota after run: usage 31 / 50, published this run: 1
+
+SUMMARY
+  stories/2026-12-05/game-18m-c488f53a/01-post.jpg: 2 tags collaborators invited: sivarsportsacademy
