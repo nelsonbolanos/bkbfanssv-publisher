@@ -1,0 +1,31 @@
+token account: bkbfanssv
+publishing quota: 31/50 used in the last 24 h, 19 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-14f-fa7611fc/01-post.jpg
+published stories/2026-12-05/game-14f-fa7611fc/01-post.jpg media=18133411828883026 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-14m-bc98783d/01-post.jpg
+01-post.jpg: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: tadeopz_","fbtrace_id":"AuJOgQioCq-SCFb0MewVXQU"}}); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-14m-bc98783d/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-14m-bc98783d/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-14m-bc98783d/01-post.jpg
+  01-post.jpg: posted with 2 tags, without @tadeopz_
+published stories/2026-12-05/game-14m-bc98783d/01-post.jpg media=18008301498031391 tags=2 published WITHOUT @tadeopz_ (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-14m-cf5829af/01-post.jpg
+published stories/2026-12-05/game-14m-cf5829af/01-post.jpg media=17983296611918368 tags=2 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-16m-0b0cd6dc/01-post.jpg
+published stories/2026-12-05/game-16m-0b0cd6dc/01-post.jpg media=18106254146386538 tags=1 collaborators invited: sivarsportsacademy
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-16m-63fba4c3/01-post.jpg
+published stories/2026-12-05/game-16m-63fba4c3/01-post.jpg media=18121444100047818 tags=2 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-16m-7d8ef0cd/01-post.jpg
+published stories/2026-12-05/game-16m-7d8ef0cd/01-post.jpg media=17916359190474352 tags=2 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-05/game-18m-02961f1c/01-post.jpg
+published stories/2026-12-05/game-18m-02961f1c/01-post.jpg media=18138378343675037 tags=2 collaborators invited: goriladeportess
+quota after run: usage 37 / 50, published this run: 7
+
+SUMMARY
+  stories/2026-12-05/game-14f-fa7611fc/01-post.jpg: 1 tags 
+  stories/2026-12-05/game-14m-bc98783d/01-post.jpg: 2 tags published WITHOUT @tadeopz_ (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-05/game-14m-cf5829af/01-post.jpg: 2 tags 
+  stories/2026-12-05/game-16m-0b0cd6dc/01-post.jpg: 1 tags collaborators invited: sivarsportsacademy
+  stories/2026-12-05/game-16m-63fba4c3/01-post.jpg: 2 tags 
+  stories/2026-12-05/game-16m-7d8ef0cd/01-post.jpg: 2 tags 
+  stories/2026-12-05/game-18m-02961f1c/01-post.jpg: 2 tags collaborators invited: goriladeportess
