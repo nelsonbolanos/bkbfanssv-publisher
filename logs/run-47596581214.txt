@@ -1,0 +1,20 @@
+video: 42.3 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["capitalinos503_bkb_club"], waiting for Instagram to process the video
+published reel media id: 18121177732813728
+API calls used: 6
+video: 50.5 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, waiting for Instagram to process the video
+published reel media id: 18121063508614882
+API calls used: 6
+video: 40.4 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["capitalinos503_bkb_club"], waiting for Instagram to process the video
+published reel media id: 17989274760095329
+API calls used: 6
+video: 38.1 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["bkb.elcambio"], waiting for Instagram to process the video
+published reel media id: 18583489531072511
+API calls used: 6
