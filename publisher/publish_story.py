@@ -288,12 +288,18 @@ for folder in dirs:
                 tags = []
                 note = f"published WITHOUT tags (tag error: {str(e)[:200]})"
                 cid = create(folder, mp4, [], spec); wait_finished(cid)
-        try:
-            mid = call("POST", f"{UID}/media_publish", {"creation_id": cid})["id"]
-        except ApiError as e:
-            if "2207042" in e.body or "Media Publish Limit" in e.body:
-                quota_stop("Instagram says: Media Publish Limit Exceeded")
-            raise
+        # 2207027 "Media ID is not available": Instagram sometimes rejects media_publish right after the container
+        # reports FINISHED (Dec 6: it stopped all 3 game posts). Rejected = not published, so waiting and retrying is safe.
+        for wait in (20, 40, 60, 0):
+            try:
+                mid = call("POST", f"{UID}/media_publish", {"creation_id": cid})["id"]
+                break
+            except ApiError as e:
+                if "2207042" in e.body or "Media Publish Limit" in e.body:
+                    quota_stop("Instagram says: Media Publish Limit Exceeded")
+                if "2207027" not in e.body or not wait: raise
+                print(f"  {name}: media not ready yet (2207027), retrying in {wait}s")
+                time.sleep(wait)
         if mp4 in COLLAB_DROPPED:
             note = (note + "; " if note else "") + f"published WITHOUT collaborators ({COLLAB_DROPPED[mp4]})"
         elif spec.get("kind") == "post" and spec.get("collaborators"):
