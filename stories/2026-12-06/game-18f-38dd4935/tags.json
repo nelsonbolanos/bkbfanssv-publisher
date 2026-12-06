@@ -1,0 +1,28 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U18 Femenino · Jornada 8\nSivar Sports Academy 28-19 Club FSB\n\nSivar Sports Academy dio la campanada ante un Club FSB que llegaba como favorito al 64 % en nuestra simulación, que proyectaba un 30-25. Tras un arranque parejo, la canasta de la #24, Renata Sandoval, a 31 segundos del cierre del primer periodo puso a Sivar arriba, y luego un parcial de 8-0 la despegó hasta 19-9. La Jugadora del Partido fue la #11, Sofía Baiza, de Sivar, con 13 puntos y 7 rebotes, y por FSB destacó la #77, Camila Robles, con 9 puntos y 12 rebotes. Sivar toma el liderato en solitario y Club FSB, pese a la derrota, queda clasificado matemáticamente a playoffs.\n\nJugadora del Partido: Sofía Baiza (Sivar Sports Academy) · 13 PTS · 7 REB · 3 AST · 16 EFF\nDestacada: Camila Robles (Club FSB) · 9 PTS · 12 REB · 0 AST · 12 EFF\n\n#u18f #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "sivarsportsacademy",
+   "club_fsb",
+   "sbssza_"
+  ],
+  "positions": {
+   "sivarsportsacademy": [
+    0.2824,
+    0.2785
+   ],
+   "club_fsb": [
+    0.1667,
+    0.4
+   ],
+   "sbssza_": [
+    0.2722,
+    0.7077
+   ]
+  },
+  "collaborators": [
+   "sivarsportsacademy"
+  ]
+ }
+}
