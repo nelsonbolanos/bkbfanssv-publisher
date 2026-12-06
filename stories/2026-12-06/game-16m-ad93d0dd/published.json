@@ -1,11 +1,14 @@
 {
- "01-post.jpg": {
-  "media_id": "18080973842777939",
-  "tags": [
-   "c.s.f.a._agape",
-   "aml_bkb_club"
-  ],
-  "note": "published WITHOUT @carlg11z (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
-  "at": "2026-12-06 23:08"
- }
+  "01-post.jpg": {
+    "media_id": "18080973842777939",
+    "tags": [
+      "c.s.f.a._agape",
+      "aml_bkb_club"
+    ],
+    "note": "published WITHOUT @carlg11z (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
+    "at": "2026-12-06 23:08",
+    "manual_web_tags": [
+      "carlg11z"
+    ]
+  }
 }
