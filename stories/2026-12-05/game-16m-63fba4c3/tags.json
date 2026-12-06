@@ -1,0 +1,20 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U16 Masculino · Jornada 8\nSprtns 47-41 Seven\n\nSeven arrancó mejor y se llevó el primer periodo, pero Sprtns respondió en el segundo con un parcial de 9-0 que le dio la vuelta al marcador antes del descanso. En un tercer periodo de ida y vuelta, la canasta del #12, José Medrano, puso a Sprtns 31-29 y desde ahí ya no volvió a ir abajo. Seven llegaba como ligero favorito al 56 % en nuestra simulación, que proyectaba un 45-42, pero Sprtns cerró con temple gracias a cuatro puntos del #14, Jorge Alabí, en el último minuto. El Jugador del Partido fue el #12 de Seven, Mathías Doratt, con 14 puntos y 14 rebotes. Con este triunfo, Sprtns corta una racha de 5 derrotas.\n\nJugador del Partido: Mathías Doratt (Seven) · 14 PTS · 14 REB · 1 AST · 22 EFF\nDestacado: Marcelo Rodríguez (Sprtns) · 19 PTS · 11 REB · 1 AST · 21 EFF\n\n* A la fecha, la suma de puntos individuales no coincide con el marcador final.\n\n#u16m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "sprtns_basketball_sv",
+   "se7enbkbclub"
+  ],
+  "positions": {
+   "sprtns_basketball_sv": [
+    0.1481,
+    0.2741
+   ],
+   "se7enbkbclub": [
+    0.1315,
+    0.4
+   ]
+  }
+ }
+}
