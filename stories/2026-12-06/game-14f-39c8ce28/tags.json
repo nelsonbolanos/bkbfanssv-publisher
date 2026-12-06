@@ -1,0 +1,23 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U14 Femenino · Jornada 8\nSivar Sports Academy 25-16 Fusalmo\n\nFusalmo pegó primero y se llevó el primer periodo, pero la canasta de la #64, Eva Pineda, a 40 segundos del descanso puso arriba a Sivar Sports Academy 11-10 y abrió un parcial de 9-0 que le dio el control. Sivar llegaba como favorita al 97 % en nuestra simulación, que proyectaba un 44-16, pero Fusalmo le hizo pelear cada posesión y mantuvo el juego mucho más cerrado. La Jugadora del Partido fue la #39, María José Ramírez, de Sivar, con 8 puntos y 10 rebotes, y en Fusalmo destacó la #6, Aylin Arteaga, con 5 puntos. Con este triunfo, Sivar sigue invicta con 8-0.\n\nJugadora del Partido: María José Ramírez (Sivar Sports Academy) · 8 PTS · 10 REB · 2 AST · 11 EFF\nDestacada: Aylin Arteaga (Fusalmo) · 5 PTS · 2 REB · 1 AST · 7 EFF\n\n#u14f #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "sivarsportsacademy",
+   "adfusalmo"
+  ],
+  "positions": {
+   "sivarsportsacademy": [
+    0.2824,
+    0.2785
+   ],
+   "adfusalmo": [
+    0.1676,
+    0.4
+   ]
+  },
+  "collaborators": [
+   "sivarsportsacademy"
+  ]
+ }
+}
