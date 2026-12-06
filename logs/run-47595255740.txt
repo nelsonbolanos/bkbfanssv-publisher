@@ -1,0 +1,5 @@
+video: 37.8 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["capitalinos503_bkb_club"], waiting for Instagram to process the video
+published reel media id: 18130352984476164
+API calls used: 7
