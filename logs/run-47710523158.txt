@@ -1,0 +1,5 @@
+video: 45.9 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["wonderbasketballacademy"], waiting for Instagram to process the video
+published reel media id: 18110473286328503
+API calls used: 6
