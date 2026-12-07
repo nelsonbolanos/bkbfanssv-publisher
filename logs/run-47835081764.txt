@@ -1,0 +1,136 @@
+all slides publicly reachable
+slide 1/8 created
+slide 2: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 2/8 created
+slide 3/8 created
+slide 4/8 created
+slide 5/8 created
+slide 6: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 6/8 created
+slide 7/8 created
+slide 8/8 created
+published media id: 17956957458318452
+SUMMARY: published; 5 tag(s) on 2 slide(s) refused (private account) -> web_tags_pending in published.json
+API calls used: 13
+all slides publicly reachable
+slide 1/6 created
+slide 2/6 created
+slide 3/6 created
+slide 4/6 created
+slide 5/6 created
+slide 6/6 created
+published media id: 18120352073037830
+API calls used: 9
+all slides publicly reachable
+slide 1/7 created
+slide 2: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 2/7 created
+slide 3/7 created
+slide 4/7 created
+slide 5/7 created
+slide 6/7 created
+slide 7/7 created
+published media id: 17915060529657081
+SUMMARY: published; 3 tag(s) on 1 slide(s) refused (private account) -> web_tags_pending in published.json
+API calls used: 11
+all slides publicly reachable
+slide 1/7 created
+slide 2: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 2/7 created
+slide 3: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 3/7 created
+slide 4/7 created
+slide 5/7 created
+slide 6/7 created
+slide 7/7 created
+published media id: 18281162905305378
+SUMMARY: published; 5 tag(s) on 2 slide(s) refused (private account) -> web_tags_pending in published.json
+API calls used: 12
+all slides publicly reachable
+slide 1/9 created
+slide 2: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 2/9 created
+slide 3/9 created
+slide 4/9 created
+slide 5/9 created
+slide 6/9 created
+slide 7: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 7/9 created
+slide 8: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 8/9 created
+slide 9/9 created
+published media id: 18124816609956264
+SUMMARY: published; 9 tag(s) on 3 slide(s) refused (private account) -> web_tags_pending in published.json
+API calls used: 15
+all slides publicly reachable
+slide 1/6 created
+slide 2/6 created
+slide 3/6 created
+slide 4/6 created
+slide 5: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 5/6 created
+slide 6/6 created
+published media id: 18082652792418744
+SUMMARY: published; 3 tag(s) on 1 slide(s) refused (private account) -> web_tags_pending in published.json
+API calls used: 10
+all slides publicly reachable
+slide 1/6 created
+slide 2/6 created
+slide 3/6 created
+slide 4/6 created
+slide 5/6 created
+slide 6/6 created
+published media id: 18137288719742509
+API calls used: 9
+all slides publicly reachable
+slide 1/5 created
+slide 2/5 created
+slide 3/5 created
+slide 4/5 created
+slide 5/5 created
+published media id: 18225488869344983
+API calls used: 8
+all slides publicly reachable
+slide 1/10 created
+slide 2/10 created
+slide 3/10 created
+slide 4/10 created
+slide 5/10 created
+slide 6/10 created
+slide 7/10 created
+slide 8/10 created
+slide 9/10 created
+slide 10/10 created
+published media id: 18053408927817883
+API calls used: 13
+all slides publicly reachable
+slide 1/8 created
+slide 2/8 created
+slide 3: a tagged account is private; creating it without tags (tags kept for the web pass)
+slide 3/8 created
+slide 4/8 created
+slide 5/8 created
+slide 6/8 created
+slide 7/8 created
+slide 8/8 created
+published media id: 18105939650361280
+SUMMARY: published; 1 tag(s) on 1 slide(s) refused (private account) -> web_tags_pending in published.json
+API calls used: 12
+all slides publicly reachable
+slide 1/7 created
+slide 2/7 created
+slide 3/7 created
+slide 4/7 created
+slide 5/7 created
+slide 6/7 created
+slide 7/7 created
+published media id: 17969101980238475
+API calls used: 10
+all slides publicly reachable
+slide 1/5 created
+slide 2/5 created
+slide 3/5 created
+slide 4/5 created
+slide 5/5 created
+published media id: 18457267702135445
+API calls used: 8
