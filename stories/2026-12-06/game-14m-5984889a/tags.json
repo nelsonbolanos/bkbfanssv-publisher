@@ -1,0 +1,23 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Vuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U14 Masculino · Jornada 8\nCapitalinos 503 55-49 Club BKB Jaguares\n\nJugador del Partido: Carlos Lizama (Capitalinos 503) · 14 PTS · 14 REB · 4 AST · 22 EFF\nDestacado: André Santos (Club BKB Jaguares) · 21 PTS · 12 REB · 1 AST · 20 EFF\n\n* A la fecha, la suma de puntos individuales no coincide con el marcador final.\n\n#u14m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "capitalinos503_bkb_club",
+   "club.jaguares.bkb.sv"
+  ],
+  "positions": {
+   "capitalinos503_bkb_club": [
+    0.2597,
+    0.2741
+   ],
+   "club.jaguares.bkb.sv": [
+    0.2926,
+    0.4
+   ]
+  },
+  "collaborators": [
+   "capitalinos503_bkb_club"
+  ]
+ }
+}
