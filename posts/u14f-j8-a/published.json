@@ -1,42 +1,49 @@
 {
- "media_id": "17956957458318452",
- "at": "2026-12-07 13:53",
- "tags": 16,
- "web_tags_pending": [
-  {
-   "file": "images/u14f-j8-a/u14f-j8-a-02.jpg",
-   "tags": [
+  "media_id": "17956957458318452",
+  "at": "2026-12-07 13:53",
+  "tags": 16,
+  "web_tags_pending": [
     {
-     "username": "capitalinos503_bkb_club",
-     "x": 0.2583,
-     "y": 0.2741
+      "file": "images/u14f-j8-a/u14f-j8-a-02.jpg",
+      "tags": [
+        {
+          "username": "capitalinos503_bkb_club",
+          "x": 0.2583,
+          "y": 0.2741
+        },
+        {
+          "username": "santateclabkb",
+          "x": 0.2527,
+          "y": 0.4044
+        },
+        {
+          "username": "vale_12._13",
+          "x": 0.7278,
+          "y": 0.7077
+        }
+      ]
     },
     {
-     "username": "santateclabkb",
-     "x": 0.2527,
-     "y": 0.4044
-    },
-    {
-     "username": "vale_12._13",
-     "x": 0.7278,
-     "y": 0.7077
+      "file": "images/u14f-j8-a/u14f-j8-a-06.jpg",
+      "tags": [
+        {
+          "username": "wonderbasketballacademy",
+          "x": 0.2749,
+          "y": 0.2785
+        },
+        {
+          "username": "mayerlynietor",
+          "x": 0.2722,
+          "y": 0.7077
+        }
+      ]
     }
-   ]
-  },
-  {
-   "file": "images/u14f-j8-a/u14f-j8-a-06.jpg",
-   "tags": [
-    {
-     "username": "wonderbasketballacademy",
-     "x": 0.2749,
-     "y": 0.2785
-    },
-    {
-     "username": "mayerlynietor",
-     "x": 0.2722,
-     "y": 0.7077
-    }
-   ]
-  }
- ]
+  ],
+  "manual_web_tags": [
+    "capitalinos503_bkb_club",
+    "mayerlynietor",
+    "santateclabkb",
+    "vale_12._13",
+    "wonderbasketballacademy"
+  ]
 }

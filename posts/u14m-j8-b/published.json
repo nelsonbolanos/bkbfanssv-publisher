@@ -1,42 +1,49 @@
 {
- "media_id": "18281162905305378",
- "at": "2026-12-07 13:57",
- "tags": 14,
- "web_tags_pending": [
-  {
-   "file": "images/u14m-j8-b/u14m-j8-b-02.jpg",
-   "tags": [
+  "media_id": "18281162905305378",
+  "at": "2026-12-07 13:57",
+  "tags": 14,
+  "web_tags_pending": [
     {
-     "username": "sansalvadorbc",
-     "x": 0.2796,
-     "y": 0.4
+      "file": "images/u14m-j8-b/u14m-j8-b-02.jpg",
+      "tags": [
+        {
+          "username": "sansalvadorbc",
+          "x": 0.2796,
+          "y": 0.4
+        },
+        {
+          "username": "gabrielgomez.11",
+          "x": 0.2722,
+          "y": 0.7077
+        }
+      ]
     },
     {
-     "username": "gabrielgomez.11",
-     "x": 0.2722,
-     "y": 0.7077
+      "file": "images/u14m-j8-b/u14m-j8-b-03.jpg",
+      "tags": [
+        {
+          "username": "aguilassonsonate2026",
+          "x": 0.2062,
+          "y": 0.2741
+        },
+        {
+          "username": "se7enbkbclub",
+          "x": 0.1315,
+          "y": 0.4
+        },
+        {
+          "username": "tadeopz_",
+          "x": 0.2722,
+          "y": 0.7077
+        }
+      ]
     }
-   ]
-  },
-  {
-   "file": "images/u14m-j8-b/u14m-j8-b-03.jpg",
-   "tags": [
-    {
-     "username": "aguilassonsonate2026",
-     "x": 0.2062,
-     "y": 0.2741
-    },
-    {
-     "username": "se7enbkbclub",
-     "x": 0.1315,
-     "y": 0.4
-    },
-    {
-     "username": "tadeopz_",
-     "x": 0.2722,
-     "y": 0.7077
-    }
-   ]
-  }
- ]
+  ],
+  "manual_web_tags": [
+    "aguilassonsonate2026",
+    "gabrielgomez.11",
+    "sansalvadorbc",
+    "se7enbkbclub",
+    "tadeopz_"
+  ]
 }
