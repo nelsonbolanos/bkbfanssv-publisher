@@ -1,0 +1,17 @@
+all slides publicly reachable
+slide 1/9 created
+slide 2/9 created
+slide 3/9 created
+slide 4/9 created
+slide 5/9 created
+slide 6/9 created
+slide 7/9 created
+slide 8/9 created
+slide 9/9 created
+published media id: 18134362618695831
+API calls used: 12
+video: 42.8 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["santateclabkb"], waiting for Instagram to process the video
+published reel media id: 18615033382067940
+API calls used: 6
