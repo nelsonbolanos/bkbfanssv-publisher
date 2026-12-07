@@ -1,0 +1,149 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@club.jaguares.bkb.sv",
+   "@c.s.f.a._agape",
+   "@academiaballers_bkb",
+   "@aguilassonsonate2026"
+  ],
+  "players": [
+   "@gabrielgomez.11"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "José López",
+  "value": "217",
+  "title": "CAMPEÓN DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@club.jaguares.bkb.sv",
+   "@santateclabkb",
+   "@goriladeportess",
+   "@santanecosbasketballclub"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "André Santos",
+  "value": "125",
+  "title": "REY DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@club.jaguares.bkb.sv",
+   "@aguilassonsonate2026"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Adrián Cosme",
+  "value": "49",
+  "title": "REY DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@academiaballers_bkb",
+   "@santateclabkb",
+   "@aguilassonsonate2026"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Lucas Velásquez",
+  "value": "50",
+  "title": "REY DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@club.jaguares.bkb.sv",
+   "@santateclabkb",
+   "@santanecosbasketballclub",
+   "@capitalinos503_bkb_club"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Javier Suvillaga",
+  "value": "12",
+  "title": "REY DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@club.jaguares.bkb.sv",
+   "@santateclabkb",
+   "@c.s.f.a._agape"
+  ],
+  "players": [],
+  "no_handle": [
+   "La Paz Este",
+   "Masferrer"
+  ],
+  "leader": "André Santos",
+  "value": "22",
+  "title": "REY DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@club.jaguares.bkb.sv",
+   "@santateclabkb",
+   "@academiaballers_bkb",
+   "@c.s.f.a._agape"
+  ],
+  "players": [
+   "@gabrielgomez.11"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "José López",
+  "value": "273",
+  "title": "REY DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@goriladeportess",
+   "@aguilassonsonate2026",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "leader": "Oliver Ponce",
+  "value": "14",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@c.s.f.a._agape",
+   "@academiaballers_bkb"
+  ],
+  "players": [
+   "@fercho20728",
+   "@gabrielgomez.11"
+  ],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@c.s.f.a._agape",
+   "@academiaballers_bkb",
+   "@aguilassonsonate2026",
+   "@capitalinos503_bkb_club",
+   "@goriladeportess",
+   "@club.jaguares.bkb.sv"
+  ],
+  "players": [
+   "@fercho20728",
+   "@gabrielgomez.11",
+   "@tadeopz_"
+  ],
+  "title": "TOP 10 DE LA JORNADA"
+ }
+}
