@@ -1,0 +1,98 @@
+{
+ "01-points.mp4": {
+  "media_id": "18104818316421337",
+  "tags": [
+   "club.jaguares.bkb.sv",
+   "c.s.f.a._agape",
+   "academiaballers_bkb",
+   "aguilassonsonate2026"
+  ],
+  "note": "published WITHOUT @gabrielgomez.11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
+  "at": "2026-12-08 00:37"
+ },
+ "02-rebounds.mp4": {
+  "media_id": "18118463486104527",
+  "tags": [
+   "club.jaguares.bkb.sv",
+   "santateclabkb",
+   "goriladeportess",
+   "santanecosbasketballclub"
+  ],
+  "note": "",
+  "at": "2026-12-08 00:37"
+ },
+ "03-assists.mp4": {
+  "media_id": "17870458959678462",
+  "tags": [
+   "santateclabkb",
+   "club.jaguares.bkb.sv",
+   "aguilassonsonate2026"
+  ],
+  "note": "",
+  "at": "2026-12-08 00:38"
+ },
+ "04-steals.mp4": {
+  "media_id": "17994145017081641",
+  "tags": [
+   "academiaballers_bkb",
+   "santateclabkb",
+   "aguilassonsonate2026"
+  ],
+  "note": "",
+  "at": "2026-12-08 00:39"
+ },
+ "05-pointsThreeMade.mp4": {
+  "media_id": "18028983632926412",
+  "tags": [
+   "club.jaguares.bkb.sv",
+   "santateclabkb",
+   "santanecosbasketballclub",
+   "capitalinos503_bkb_club"
+  ],
+  "note": "",
+  "at": "2026-12-08 00:40"
+ },
+ "06-blocks.mp4": {
+  "media_id": "18141981307650030",
+  "tags": [
+   "club.jaguares.bkb.sv",
+   "santateclabkb",
+   "c.s.f.a._agape"
+  ],
+  "note": "",
+  "at": "2026-12-08 00:41"
+ },
+ "07-efficiency.mp4": {
+  "media_id": "17972451516011916",
+  "tags": [
+   "club.jaguares.bkb.sv",
+   "santateclabkb",
+   "academiaballers_bkb",
+   "c.s.f.a._agape"
+  ],
+  "note": "published WITHOUT @gabrielgomez.11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient)",
+  "at": "2026-12-08 00:41"
+ },
+ "08-sixth.mp4": {
+  "media_id": "18457126312130610",
+  "tags": [
+   "goriladeportess",
+   "aguilassonsonate2026",
+   "sivarsportsacademy"
+  ],
+  "note": "",
+  "at": "2026-12-08 00:42"
+ },
+ "09-dreamteam.mp4": {
+  "media_id": "18138215218740666",
+  "tags": [],
+  "note": "published WITHOUT tags (tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient\":false,\"error_user_title\":\"Cannot load user with a private profile or invalid u)",
+  "at": "2026-12-08 00:43"
+ },
+ "10-top10.mp4": {
+  "media_id": "18131692397402440",
+  "tags": [],
+  "note": "published WITHOUT tags (tag error: HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient\":false,\"error_user_title\":\"Cannot load user with a private profile or invalid u)",
+  "at": "2026-12-08 00:44"
+ }
+}
