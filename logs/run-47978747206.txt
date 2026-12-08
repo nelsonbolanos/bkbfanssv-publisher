@@ -1,0 +1,18 @@
+all slides publicly reachable
+slide 1/9 created
+slide 2/9 created
+slide 3/9 created
+slide 4/9 created
+slide 5/9 created
+slide 6/9 created
+slide 7/9 created
+slide 8/9 created
+slide 9/9 created
+published media id: 18084018692735962
+collaborators invited: ["mister_ligadesarrollo"] (each club must accept in the app)
+API calls used: 12
+video: 1.6 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, waiting for Instagram to process the video
+published reel media id: 18162219613444181
+API calls used: 4
