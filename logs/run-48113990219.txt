@@ -1,0 +1,2 @@
+video: 39.6 MB (ffprobe not available: codecs/duration not checked)
+image not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/images/tararan-u18f-gorillaz-santaines-2026-12-05/reel.mp4
