@@ -1,0 +1,65 @@
+token account: bkbfanssv
+publishing quota: 24/50 used in the last 24 h, 26 left
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/01-points.mp4
+published stories/2026-12-09/u18f/01-points.mp4 media=18116819813178745 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/02-rebounds.mp4
+published stories/2026-12-09/u18f/02-rebounds.mp4 media=18192342247413753 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/03-assists.mp4
+published stories/2026-12-09/u18f/03-assists.mp4 media=18047114783667376 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/04-steals.mp4
+published stories/2026-12-09/u18f/04-steals.mp4 media=18114144011364030 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/05-pointsThreeMade.mp4
+published stories/2026-12-09/u18f/05-pointsThreeMade.mp4 media=18017795960764723 tags=2 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/06-blocks.mp4
+published stories/2026-12-09/u18f/06-blocks.mp4 media=18038971244886205 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/07-efficiency.mp4
+published stories/2026-12-09/u18f/07-efficiency.mp4 media=18116247146188682 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/08-sixth.mp4
+published stories/2026-12-09/u18f/08-sixth.mp4 media=18119149046116339 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/09-dreamteam.mp4
+published stories/2026-12-09/u18f/09-dreamteam.mp4 media=18168682960493846 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18f/10-top10.mp4
+published stories/2026-12-09/u18f/10-top10.mp4 media=18146301985617354 tags=6 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/01-points.mp4
+published stories/2026-12-09/u18m/01-points.mp4 media=18167218321449605 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/02-rebounds.mp4
+published stories/2026-12-09/u18m/02-rebounds.mp4 media=18107147168355138 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/03-assists.mp4
+published stories/2026-12-09/u18m/03-assists.mp4 media=18179962498457792 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/04-steals.mp4
+published stories/2026-12-09/u18m/04-steals.mp4 media=18122189684002835 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/05-pointsThreeMade.mp4
+published stories/2026-12-09/u18m/05-pointsThreeMade.mp4 media=18457909621121766 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/06-blocks.mp4
+published stories/2026-12-09/u18m/06-blocks.mp4 media=18140813011708998 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/07-efficiency.mp4
+published stories/2026-12-09/u18m/07-efficiency.mp4 media=18106651853377992 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/08-sixth.mp4
+published stories/2026-12-09/u18m/08-sixth.mp4 media=18349573978251506 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/09-dreamteam.mp4
+published stories/2026-12-09/u18m/09-dreamteam.mp4 media=17998068111052389 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-09/u18m/10-top10.mp4
+published stories/2026-12-09/u18m/10-top10.mp4 media=18120627350611500 tags=6 
+quota after run: usage 23 / 50, published this run: 20
+
+SUMMARY
+  stories/2026-12-09/u18f/01-points.mp4: 3 tags 
+  stories/2026-12-09/u18f/02-rebounds.mp4: 3 tags 
+  stories/2026-12-09/u18f/03-assists.mp4: 4 tags 
+  stories/2026-12-09/u18f/04-steals.mp4: 4 tags 
+  stories/2026-12-09/u18f/05-pointsThreeMade.mp4: 2 tags 
+  stories/2026-12-09/u18f/06-blocks.mp4: 5 tags 
+  stories/2026-12-09/u18f/07-efficiency.mp4: 4 tags 
+  stories/2026-12-09/u18f/08-sixth.mp4: 4 tags 
+  stories/2026-12-09/u18f/09-dreamteam.mp4: 5 tags 
+  stories/2026-12-09/u18f/10-top10.mp4: 6 tags 
+  stories/2026-12-09/u18m/01-points.mp4: 4 tags 
+  stories/2026-12-09/u18m/02-rebounds.mp4: 5 tags 
+  stories/2026-12-09/u18m/03-assists.mp4: 5 tags 
+  stories/2026-12-09/u18m/04-steals.mp4: 3 tags 
+  stories/2026-12-09/u18m/05-pointsThreeMade.mp4: 3 tags 
+  stories/2026-12-09/u18m/06-blocks.mp4: 5 tags 
+  stories/2026-12-09/u18m/07-efficiency.mp4: 4 tags 
+  stories/2026-12-09/u18m/08-sixth.mp4: 4 tags 
+  stories/2026-12-09/u18m/09-dreamteam.mp4: 4 tags 
+  stories/2026-12-09/u18m/10-top10.mp4: 6 tags 
