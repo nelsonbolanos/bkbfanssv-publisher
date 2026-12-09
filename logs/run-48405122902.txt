@@ -1,0 +1,5 @@
+video: 41.1 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["sivarsportsacademy"], waiting for Instagram to process the video
+published reel media id: 18092120120295295
+API calls used: 7
