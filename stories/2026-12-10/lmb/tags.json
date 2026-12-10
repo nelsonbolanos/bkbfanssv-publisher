@@ -1,0 +1,50 @@
+{
+ "08-sixth.mp4": {
+  "handles": [
+   "@santa_anab.c_oficial",
+   "@metapanbcoficial",
+   "@lmb_elsalvador"
+  ],
+  "players": [],
+  "leader": "Nelson  Gómez",
+  "value": "10.0",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@metapanbcoficial",
+   "@santa_anab.c_oficial",
+   "@lmb_elsalvador"
+  ],
+  "players": [
+   "@leandrewknight",
+   "@iamdarnelljohnson",
+   "@chiquiton_7"
+  ],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@metapanbcoficial",
+   "@santa_anab.c_oficial",
+   "@lmb_elsalvador"
+  ],
+  "players": [
+   "@leandrewknight",
+   "@iamdarnelljohnson",
+   "@chiquiton_7"
+  ],
+  "title": "TOP 10 DE LA JORNADA"
+ },
+ "11-top10-sv.mp4": {
+  "handles": [
+   "@metapanbcoficial",
+   "@santa_anab.c_oficial",
+   "@lmb_elsalvador"
+  ],
+  "players": [
+   "@chiquiton_7"
+  ],
+  "title": "TOP 10 SALVADOREÑOS DE LA SEMANA"
+ }
+}
