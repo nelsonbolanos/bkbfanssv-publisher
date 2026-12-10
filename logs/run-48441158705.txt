@@ -1,0 +1,8 @@
+all slides publicly reachable
+slide 1/4 created
+slide 2/4 created
+slide 3/4 created
+slide 4/4 created
+published media id: 18082857398429467
+collaborators invited: ["mister_ligadesarrollo"] (each club must accept in the app)
+API calls used: 7
