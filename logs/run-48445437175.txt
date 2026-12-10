@@ -1,0 +1,5 @@
+video: 23.1 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["santateclabkb"], waiting for Instagram to process the video
+published reel media id: 18122966173953400
+API calls used: 6
