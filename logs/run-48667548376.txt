@@ -1,0 +1,17 @@
+token account: bkbfanssv
+publishing quota: 26/50 used in the last 24 h, 24 left
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-10/lmb/08-sixth.mp4
+published stories/2026-12-10/lmb/08-sixth.mp4 media=17955781455350930 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-10/lmb/09-dreamteam.mp4
+published stories/2026-12-10/lmb/09-dreamteam.mp4 media=18476525173138720 tags=6 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-10/lmb/10-top10.mp4
+published stories/2026-12-10/lmb/10-top10.mp4 media=18437764573148765 tags=6 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-10/lmb/11-top10-sv.mp4
+published stories/2026-12-10/lmb/11-top10-sv.mp4 media=18076212032595079 tags=4 
+quota after run: usage 25 / 50, published this run: 4
+
+SUMMARY
+  stories/2026-12-10/lmb/08-sixth.mp4: 3 tags 
+  stories/2026-12-10/lmb/09-dreamteam.mp4: 6 tags 
+  stories/2026-12-10/lmb/10-top10.mp4: 6 tags 
+  stories/2026-12-10/lmb/11-top10-sv.mp4: 4 tags 
