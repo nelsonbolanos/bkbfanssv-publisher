@@ -1,0 +1,33 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "Sivar Sports Academy vs Gorillaz · U16 Masculino · Liga de Desarrollo\n\nVuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U16 Masculino · Jornada 9\nSivar Sports Academy 37-30 Gorillaz\n\nGorillaz arrancó mandando 8-0 en el primer periodo, pero Sivar Sports Academy remontó poco a poco y llegó empatado al último periodo. Con 3:15 por jugar, una canasta del #01, Cooper Tidwell, puso arriba a Sivar y abrió un parcial de 10-0 que decidió el juego. Tidwell fue el Jugador del Partido con 24 puntos y 8 rebotes; por Gorillaz destacó el #0, Emmanuel Herrera, con 9 rebotes. Sivar se lo llevó ante un Gorillaz que llegaba como favorito al 55 % en nuestra simulación, que proyectaba un 53-51. Sivar sigue invicto con 7-0 y alcanza la cima, donde comparte el primer lugar con cuatro equipos.\n\nJugador del Partido: Cooper Tidwell (Sivar Sports Academy) · 24 PTS · 8 REB · 1 AST · 21 EFF\nDestacado: Emmanuel Herrera (Gorillaz) · 5 PTS · 9 REB · 1 AST · 11 EFF\n\n#u16m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "sivarsportsacademy",
+   "goriladeportess",
+   "coopertidwell_01",
+   "herrera.x34"
+  ],
+  "positions": {
+   "sivarsportsacademy": [
+    0.2824,
+    0.2785
+   ],
+   "goriladeportess": [
+    0.1648,
+    0.4
+   ],
+   "coopertidwell_01": [
+    0.2722,
+    0.7077
+   ],
+   "herrera.x34": [
+    0.7278,
+    0.7077
+   ]
+  },
+  "collaborators": [
+   "sivarsportsacademy"
+  ]
+ }
+}
