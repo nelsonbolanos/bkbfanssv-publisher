@@ -1,2 +1,5 @@
 video: 27.5 MB (ffprobe not available: codecs/duration not checked)
 image not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/images/top10-ganador-2026-11-30-06/reel.mp4
+video: 27.5 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container failed: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: lucas_1vlss","fbtrace_id":"AWqu0AF7fX6lul9Zvu4x6-3"}}
