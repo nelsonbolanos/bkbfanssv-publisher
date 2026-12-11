@@ -1,0 +1,26 @@
+token account: bkbfanssv
+publishing quota: 12/50 used in the last 24 h, 38 left
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/u21m/01-points.mp4
+published stories/2026-12-11/u21m/01-points.mp4 media=17960384178292895 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/u21m/02-rebounds.mp4
+published stories/2026-12-11/u21m/02-rebounds.mp4 media=18088083374384495 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/u21m/03-assists.mp4
+published stories/2026-12-11/u21m/03-assists.mp4 media=18119731964035385 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/u21m/04-steals.mp4
+published stories/2026-12-11/u21m/04-steals.mp4 media=18137222497684380 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/u21m/05-pointsThreeMade.mp4
+published stories/2026-12-11/u21m/05-pointsThreeMade.mp4 media=18138871876760517 tags=6 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/u21m/06-blocks.mp4
+published stories/2026-12-11/u21m/06-blocks.mp4 media=18124393349070998 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/u21m/07-efficiency.mp4
+published stories/2026-12-11/u21m/07-efficiency.mp4 media=18428750563153135 tags=4 
+quota after run: usage 14 / 50, published this run: 7
+
+SUMMARY
+  stories/2026-12-11/u21m/01-points.mp4: 4 tags 
+  stories/2026-12-11/u21m/02-rebounds.mp4: 5 tags 
+  stories/2026-12-11/u21m/03-assists.mp4: 4 tags 
+  stories/2026-12-11/u21m/04-steals.mp4: 5 tags 
+  stories/2026-12-11/u21m/05-pointsThreeMade.mp4: 6 tags 
+  stories/2026-12-11/u21m/06-blocks.mp4: 4 tags 
+  stories/2026-12-11/u21m/07-efficiency.mp4: 4 tags 
