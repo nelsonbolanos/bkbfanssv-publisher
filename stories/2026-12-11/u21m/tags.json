@@ -1,0 +1,108 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@salvadorenos_bc_fans",
+   "@nejapabc_",
+   "@capitalinos503_bkb_club",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Brujos de Izalco",
+   "Santiagueño B.C."
+  ],
+  "leader": "Josué Elías",
+  "value": "116",
+  "title": "CAMPEÓN DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@capitalinos503_bkb_club",
+   "@nejapabc_",
+   "@sansalvadorbc",
+   "@se7enbkbclub",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Cougars"
+  ],
+  "leader": "David Rodríguez",
+  "value": "80",
+  "title": "REY DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@nejapabc_",
+   "@sansalvadorbc",
+   "@santateclabkb",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Cougars"
+  ],
+  "leader": "Jairo  Alegría",
+  "value": "46",
+  "title": "REY DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@nejapabc_",
+   "@sansalvadorbc",
+   "@tigreselsalvador",
+   "@se7enbkbclub",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Jairo  Alegría",
+  "value": "27",
+  "title": "REY DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@nejapabc_",
+   "@santateclabkb",
+   "@apgbulldogs_sv",
+   "@santanecosbasketballclub",
+   "@se7enbkbclub",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Alexander Ayala",
+  "value": "18",
+  "title": "REY DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@salvadorenos_bc_fans",
+   "@santateclabkb",
+   "@sansalvadorbc",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "El Origen B.C."
+  ],
+  "leader": "Leandro Guerra",
+  "value": "16",
+  "title": "REY DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@nejapabc_",
+   "@capitalinos503_bkb_club",
+   "@se7enbkbclub",
+   "@sub21_fesabal"
+  ],
+  "players": [],
+  "no_handle": [
+   "Brujos de Izalco"
+  ],
+  "leader": "Diego Hernández",
+  "value": "181",
+  "title": "REY DE LA EFICIENCIA"
+ }
+}
