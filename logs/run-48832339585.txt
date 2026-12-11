@@ -1,0 +1,8 @@
+video: 42.5 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["apgbulldogs_sv"], waiting for Instagram to process the video
+published reel media id: 18136053289811557
+API calls used: 8
+video: 27.5 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container failed: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: lucas_1vlss","fbtrace_id":"AZpoVsVKt4qzAhrxDFKnAZb"}}
