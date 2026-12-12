@@ -1,0 +1,14 @@
+token account: bkbfanssv
+publishing quota: 15/50 used in the last 24 h, 35 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/game-21m-5e1c2330/01-post.jpg
+published stories/2026-12-11/game-21m-5e1c2330/01-post.jpg media=18029934251930566 tags=2 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/game-21m-80f23085/01-post.jpg
+published stories/2026-12-11/game-21m-80f23085/01-post.jpg media=18075163169795092 tags=0 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-11/game-21m-991d02c7/01-post.jpg
+published stories/2026-12-11/game-21m-991d02c7/01-post.jpg media=18151964314570917 tags=1 collaborators invited: santateclabkb
+quota after run: usage 17 / 50, published this run: 3
+
+SUMMARY
+  stories/2026-12-11/game-21m-5e1c2330/01-post.jpg: 2 tags 
+  stories/2026-12-11/game-21m-80f23085/01-post.jpg: 0 tags 
+  stories/2026-12-11/game-21m-991d02c7/01-post.jpg: 1 tags collaborators invited: santateclabkb
