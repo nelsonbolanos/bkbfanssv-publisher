@@ -1,0 +1,22 @@
+token account: bkbfanssv
+publishing quota: 30/50 used in the last 24 h, 20 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14f-7325ba54/01-post.jpg
+01-post.jpg: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: vale_12._13","fbtrace_id":"A-xUBxB4ZLIlzv_ydWCpQSn"}}); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14f-7325ba54/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14f-7325ba54/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14f-7325ba54/01-post.jpg
+  01-post.jpg: posted with 2 tags, without @vale_12._13
+published stories/2026-12-12/game-14f-7325ba54/01-post.jpg media=17962147848023762 tags=2 published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: santateclabkb
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14m-7398bc08/01-post.jpg
+published stories/2026-12-12/game-14m-7398bc08/01-post.jpg media=18136664254773236 tags=2 collaborators invited: sansalvadorbc
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-16f-4765a2b6/01-post.jpg
+published stories/2026-12-12/game-16f-4765a2b6/01-post.jpg media=18476312632136407 tags=2 collaborators invited: salvadorenas.bc
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-18m-4efe8965/01-post.jpg
+published stories/2026-12-12/game-18m-4efe8965/01-post.jpg media=17914242435598225 tags=1 
+quota after run: usage 33 / 50, published this run: 4
+
+SUMMARY
+  stories/2026-12-12/game-14f-7325ba54/01-post.jpg: 2 tags published WITHOUT @vale_12._13 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: santateclabkb
+  stories/2026-12-12/game-14m-7398bc08/01-post.jpg: 2 tags collaborators invited: sansalvadorbc
+  stories/2026-12-12/game-16f-4765a2b6/01-post.jpg: 2 tags collaborators invited: salvadorenas.bc
+  stories/2026-12-12/game-18m-4efe8965/01-post.jpg: 1 tags 
