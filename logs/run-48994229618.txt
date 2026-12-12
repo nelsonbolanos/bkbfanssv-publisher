@@ -1,0 +1,15 @@
+token account: bkbfanssv
+publishing quota: 28/50 used in the last 24 h, 22 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14m-571b05e5/01-post.jpg
+01-post.jpg: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: gabrielgomez.11","fbtrace_id":"AXXE9koXs1N1yv_O8GZzM9C"}}); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14m-571b05e5/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14m-571b05e5/01-post.jpg
+  01-post.jpg: posted with 1 tags, without @gabrielgomez.11
+published stories/2026-12-12/game-14m-571b05e5/01-post.jpg media=18118227218332490 tags=1 published WITHOUT @gabrielgomez.11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-18m-369af940/01-post.jpg
+published stories/2026-12-12/game-18m-369af940/01-post.jpg media=18218886277317069 tags=2 collaborators invited: goriladeportess
+quota after run: usage 30 / 50, published this run: 2
+
+SUMMARY
+  stories/2026-12-12/game-14m-571b05e5/01-post.jpg: 1 tags published WITHOUT @gabrielgomez.11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-12/game-18m-369af940/01-post.jpg: 2 tags collaborators invited: goriladeportess
