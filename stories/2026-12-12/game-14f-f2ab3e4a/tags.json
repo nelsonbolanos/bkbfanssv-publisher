@@ -1,0 +1,23 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "AML vs Santa Inés · U14 Femenino · Liga de Desarrollo\n\nVuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U14 Femenino · Jornada 9\nAML 45-18 Santa Inés\n\nAML dio la campanada ante un Santa Inés que llegaba como favorito al 79 % en nuestra simulación, que proyectaba un 35-24. Santa Inés abrió 5-0, pero AML respondió con un parcial de 20-0 entre el primer y el segundo periodo, con la canasta de la #8, Valentina Torres, que la puso al frente por primera vez. Desde ahí AML manejó el juego y cerró con fuerza el último periodo. La #8, Valentina Torres, fue la Jugadora del Partido con 4 rebotes y 4 asistencias, y en Santa Inés destacó la #8, Katya Alberto, con 3 puntos. Con este triunfo, AML corta una racha de 5 derrotas.\n\nJugadora del Partido: Valentina Torres (AML) · 6 PTS · 4 REB · 4 AST · 17 EFF\nDestacada: Katya Alberto (Santa Inés) · 3 PTS · 2 REB · 1 AST · 5 EFF\n\n#u14f #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "aml_bkb_club",
+   "santaines.csi"
+  ],
+  "positions": {
+   "aml_bkb_club": [
+    0.1097,
+    0.2741
+   ],
+   "santaines.csi": [
+    0.1917,
+    0.4
+   ]
+  },
+  "collaborators": [
+   "aml_bkb_club"
+  ]
+ }
+}
