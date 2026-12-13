@@ -1,0 +1,19 @@
+token account: bkbfanssv
+publishing quota: 47/50 used in the last 24 h, 3 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14f-0d45b334/01-post.jpg
+published stories/2026-12-12/game-14f-0d45b334/01-post.jpg media=17927709771221362 tags=3 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-14f-f2ab3e4a/01-post.jpg
+published stories/2026-12-12/game-14f-f2ab3e4a/01-post.jpg media=18124282988066135 tags=2 collaborators invited: aml_bkb_club
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-16m-219232b1/01-post.jpg
+01-post.jpg: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: carlg11z","fbtrace_id":"A2k_Yrvvt-ht_67i4DYMSgy"}}); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-16m-219232b1/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-16m-219232b1/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-12/game-16m-219232b1/01-post.jpg
+  01-post.jpg: posted with 2 tags, without @carlg11z
+published stories/2026-12-12/game-16m-219232b1/01-post.jpg media=18122433929050034 tags=2 published WITHOUT @carlg11z (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: sansalvadorbc
+quota after run: usage 49 / 50, published this run: 3
+
+SUMMARY
+  stories/2026-12-12/game-14f-0d45b334/01-post.jpg: 3 tags 
+  stories/2026-12-12/game-14f-f2ab3e4a/01-post.jpg: 2 tags collaborators invited: aml_bkb_club
+  stories/2026-12-12/game-16m-219232b1/01-post.jpg: 2 tags published WITHOUT @carlg11z (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: sansalvadorbc
