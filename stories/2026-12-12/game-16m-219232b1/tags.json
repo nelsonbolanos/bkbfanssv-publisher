@@ -1,0 +1,28 @@
+{
+ "01-post.jpg": {
+  "kind": "post",
+  "caption": "San Salvador B.C. vs AML · U16 Masculino · Liga de Desarrollo\n\nVuelve la acción de la Liga de Desarrollo 🏀 @ligasdedesarrollo.fesabal\n\nFINAL · U16 Masculino · Jornada 9\nSan Salvador B.C. 35-32 AML\n\nSan Salvador B.C. dio la campanada ante un AML que llegaba como favorito al 68 % en nuestra simulación, que proyectaba un 43-34 para AML. AML entró al último periodo arriba 21-25, pero San Salvador respondió con un parcial de 8-0 en un duelo con 9 cambios de ventaja. Tras el empate a 32 de AML, el triple del #8, Luis Ayala, a 38 segundos del final le devolvió el mando a San Salvador, y AML no pudo capitalizar sus últimas oportunidades. El Jugador del Partido fue el #11, Diego Serpas, de San Salvador, con 8 puntos y 7 rebotes, y en AML destacó el #30, Carlos García, con 11 puntos.\n\nJugador del Partido: Diego Serpas (San Salvador B.C.) · 8 PTS · 7 REB · 6 AST · 18 EFF\nDestacado: Carlos García (AML) · 11 PTS · 5 REB · 2 AST · 14 EFF\n\n#u16m #ligadedesarrollo #fesabal #elsalvador #clausura2026 #baloncesto",
+  "handles": [
+   "sansalvadorbc",
+   "aml_bkb_club",
+   "carlg11z"
+  ],
+  "positions": {
+   "sansalvadorbc": [
+    0.2806,
+    0.2741
+   ],
+   "aml_bkb_club": [
+    0.1097,
+    0.4
+   ],
+   "carlg11z": [
+    0.7278,
+    0.7077
+   ]
+  },
+  "collaborators": [
+   "sansalvadorbc"
+  ]
+ }
+}
