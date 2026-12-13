@@ -1,0 +1,10 @@
+token account: bkbfanssv
+publishing quota: 38/50 used in the last 24 h, 12 left
+01-post.jpg: container failed with tags (HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-21m-627f2369/01-post.jpg); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-21m-627f2369/01-post.jpg
+  01-post.jpg: posted with 1 tags, without @tigreselsalvador
+published stories/2026-12-13/game-21m-627f2369/01-post.jpg media=17952334965072009 tags=1 published WITHOUT @tigreselsalvador (Instagram rejected it: private or invalid; tag error: HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-21m-62)
+quota after run: usage 38 / 50, published this run: 1
+
+SUMMARY
+  stories/2026-12-13/game-21m-627f2369/01-post.jpg: 1 tags published WITHOUT @tigreselsalvador (Instagram rejected it: private or invalid; tag error: HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-21m-62)
