@@ -1,0 +1,30 @@
+token account: bkbfanssv
+publishing quota: 38/50 used in the last 24 h, 12 left
+01-post.jpg: container failed with tags (HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14f-5bcc0088/01-post.jpg); retrying
+Traceback (most recent call last):
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 268, in <module>
+    cid = create(folder, mp4, tags, spec); wait_finished(cid)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 180, in create
+    if mp4.lower().endswith(".jpg"): return create_image(mp4, tags, spec)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 170, in create_image
+    wait_public(p["image_url"])
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 133, in wait_public
+    raise ApiError(0, f"video not publicly reachable: {url}")
+ApiError: HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14f-5bcc0088/01-post.jpg
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 290, in <module>
+    cid = create(folder, mp4, [], spec); wait_finished(cid)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 180, in create
+    if mp4.lower().endswith(".jpg"): return create_image(mp4, tags, spec)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 170, in create_image
+    wait_public(p["image_url"])
+  File "/home/runner/work/bkbfanssv-publisher/bkbfanssv-publisher/publisher/publish_story.py", line 133, in wait_public
+    raise ApiError(0, f"video not publicly reachable: {url}")
+ApiError: HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14f-5bcc0088/01-post.jpg
