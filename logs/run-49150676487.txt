@@ -1,0 +1,16 @@
+token account: bkbfanssv
+publishing quota: 40/50 used in the last 24 h, 10 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-16f-9c5cb676/01-post.jpg
+01-post.jpg: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: merlin.beatriz18","fbtrace_id":"AE_QQTEsandBUa2ezZSAtR2"}}); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-16f-9c5cb676/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-16f-9c5cb676/01-post.jpg
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-16f-9c5cb676/01-post.jpg
+  01-post.jpg: posted with 2 tags, without @merlin.beatriz18
+published stories/2026-12-13/game-16f-9c5cb676/01-post.jpg media=18120136589133048 tags=2 published WITHOUT @merlin.beatriz18 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: wonderbasketballacademy
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-16f-b4f3cb8e/01-post.jpg
+published stories/2026-12-13/game-16f-b4f3cb8e/01-post.jpg media=18132229579905854 tags=1 
+quota after run: usage 38 / 50, published this run: 2
+
+SUMMARY
+  stories/2026-12-13/game-16f-9c5cb676/01-post.jpg: 2 tags published WITHOUT @merlin.beatriz18 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient); collaborators invited: wonderbasketballacademy
+  stories/2026-12-13/game-16f-b4f3cb8e/01-post.jpg: 1 tags 
