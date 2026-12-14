@@ -1,0 +1,12 @@
+token account: bkbfanssv
+publishing quota: 34/50 used in the last 24 h, 16 left
+01-post.jpg: container failed with tags (HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14f-7549e56f/01-post.jpg); retrying
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14f-7549e56f/01-post.jpg
+published stories/2026-12-13/game-14f-7549e56f/01-post.jpg media=18115614356621138 tags=0 published WITHOUT tags (tag error: HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14f-7549e56f/01-post.jpg); collaborators invited: sivarsportsacademy
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14m-1c7ff170/01-post.jpg
+published stories/2026-12-13/game-14m-1c7ff170/01-post.jpg media=17960104380313231 tags=1 
+quota after run: usage 33 / 50, published this run: 2
+
+SUMMARY
+  stories/2026-12-13/game-14f-7549e56f/01-post.jpg: 0 tags published WITHOUT tags (tag error: HTTP 0: video not publicly reachable: https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-13/game-14f-7549e56f/01-post.jpg); collaborators invited: sivarsportsacademy
+  stories/2026-12-13/game-14m-1c7ff170/01-post.jpg: 1 tags 
