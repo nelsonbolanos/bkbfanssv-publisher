@@ -1,0 +1,5 @@
+video: 38.9 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, collaborators invited: ["sprtns_basketball_sv"], waiting for Instagram to process the video
+published reel media id: 18048078527834473
+API calls used: 6
