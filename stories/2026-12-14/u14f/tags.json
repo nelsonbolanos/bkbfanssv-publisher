@@ -1,0 +1,150 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@batanecas.bc",
+   "@wonderbasketballacademy",
+   "@santaines.csi",
+   "@goriladeportess"
+  ],
+  "players": [
+   "@vale_12._13"
+  ],
+  "no_handle": [],
+  "leader": "Valeria Hernández",
+  "value": "143",
+  "title": "CAMPEONA DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@dragons.sub14fem",
+   "@capitalinos503_bkb_club",
+   "@santateclabkb",
+   "@santanecosbasketballclub",
+   "@wonderbasketballacademy"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Sofía Lizama",
+  "value": "81",
+  "title": "REINA DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@wonderbasketballacademy",
+   "@goriladeportess"
+  ],
+  "players": [
+   "@vale_12._13"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Valeria Hernández",
+  "value": "27",
+  "title": "REINA DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@goriladeportess",
+   "@batanecas.bc",
+   "@wonderbasketballacademy"
+  ],
+  "players": [
+   "@vale_12._13"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Valeria Hernández",
+  "value": "63",
+  "title": "REINA DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@adfusalmo",
+   "@santateclabkb",
+   "@goriladeportess",
+   "@santaanacitybasketballacademy"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Paola García",
+  "value": "10",
+  "title": "REINA DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@adfusalmo",
+   "@batanecas.bc",
+   "@santaines.csi",
+   "@capitalinos503_bkb_club",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Zoe Gámez",
+  "value": "15",
+  "title": "REINA DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@goriladeportess",
+   "@sivarsportsacademy"
+  ],
+  "players": [
+   "@vale_12._13"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Valeria Hernández",
+  "value": "178",
+  "title": "REINA DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@aml_bkb_club",
+   "@dragons.sub14fem",
+   "@sansalvadorbc",
+   "@sivarsportsacademy",
+   "@goriladeportess"
+  ],
+  "players": [],
+  "leader": "Valentina Torres",
+  "value": "17",
+  "title": "SEXTA REINA"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@capitalinos503_bkb_club",
+   "@batanecas.bc",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@santaanacitybasketballacademy"
+  ],
+  "players": [
+   "@vale_12._13"
+  ],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@capitalinos503_bkb_club",
+   "@batanecas.bc",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@santaanacitybasketballacademy",
+   "@club.jaguares.bkb.sv"
+  ],
+  "players": [
+   "@vale_12._13",
+   "@sofisalamancaa",
+   "@laura_cuellar1710"
+  ],
+  "title": "TOP 10 DE LA JORNADA"
+ }
+}
