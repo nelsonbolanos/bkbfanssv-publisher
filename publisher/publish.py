@@ -196,7 +196,7 @@ def publish_reel(m):
     err = reel.check_media(info, size)
     if err:
         sys.exit(f"{m['video']}:\n  " + "\n  ".join(err))
-    p = reel.payload(m, IMG or "(IMAGE_BASE_URL)")
+    p = reel.payload(m, IMG or "(IMAGE_BASE_URL)", root)
     if DRY:
         print(f"DRY RUN reel. account={UID or '(IG_USER_ID unset)'} api={VER}")
         print("video:", reel.summary(info, size))
@@ -208,9 +208,9 @@ def publish_reel(m):
     if not (TOKEN and UID and IMG):
         sys.exit("IG_TOKEN, IG_USER_ID and IMAGE_BASE_URL must be set")
     print("video:", reel.summary(info, size))
-    wait_public(p["video_url"])
+    wait_public(p["video_url"], tries=60, local=video)
     if "cover_url" in p:
-        wait_public(p["cover_url"])
+        wait_public(p["cover_url"], tries=60, local=os.path.join(root, m["cover"]))
     print("reel media publicly reachable")
     r = create_container(p)
     if "_error" in r:

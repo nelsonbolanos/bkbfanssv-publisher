@@ -56,6 +56,14 @@ class Manifest(unittest.TestCase):
         self.assertEqual(p["share_to_feed"], "false")
         self.assertNotIn("user_tags", p)
 
+    def test_payload_versioned_urls(self):
+        with open(os.path.join(self.root, "images/r/reel.mp4"), "wb") as f:
+            f.write(b"v2")
+        p = reel.payload(self.m(cover="images/r/cover.jpg"), "https://x.io/p", self.root)
+        self.assertRegex(p["video_url"], r"^https://x\.io/p/images/r/reel\.mp4\?v=[0-9a-f]{12}$")
+        self.assertRegex(p["cover_url"], r"^https://x\.io/p/images/r/cover\.jpg\?v=[0-9a-f]{12}$")
+        self.assertNotEqual(p["video_url"], p["cover_url"])
+
     def test_size_without_ffprobe(self):
         self.assertEqual(reel.check_media(None, 5 * 1048576), [])
         self.assertTrue(reel.check_media(None, 200 * 1048576))

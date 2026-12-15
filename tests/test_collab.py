@@ -20,13 +20,16 @@ class Resp(io.BytesIO):
 class FakeIG:
     """Records every POST /media payload. reject(payload) -> (code, body) makes that request fail."""
     def __init__(self, reject=None):
-        self.posts, self.reject, self.n = [], reject or (lambda p: None), 0
+        self.posts, self.reject, self.n, self.media_root = [], reject or (lambda p: None), 0, None
 
     def __call__(self, req, timeout=None):
         if req.get_method() == "HEAD":
             return Resp(b"")
         url = req.full_url
         if req.get_method() == "GET":
+            if self.media_root and url.startswith(ENV["IMAGE_BASE_URL"] + "/"):   # Pages serving the pushed file
+                with open(os.path.join(self.media_root, url[len(ENV["IMAGE_BASE_URL"]) + 1:].split("?")[0]), "rb") as f:
+                    return Resp(f.read())
             if "content_publishing_limit" in url:
                 return Resp(json.dumps({"data": [{"quota_usage": 0, "config": {"quota_total": 100}}]}).encode())
             return Resp(b'{"status_code": "FINISHED"}')
@@ -106,6 +109,7 @@ class Reel(unittest.TestCase):
     def publish(self, fake, **kw):
         mp = os.path.join(self.root, "posts/r/manifest.json")
         json.dump(self.m(**kw), open(mp, "w"))
+        fake.media_root = self.root
         with mock.patch.object(reel, "probe", return_value=None):
             code, out = run("publish.py", [mp], fake)
         log = os.path.join(self.root, "posts/r/published.json")

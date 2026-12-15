@@ -20,7 +20,7 @@ Rules enforced: MP4 H.264 + AAC (audio required), 9:16, 3 s-15 min, 23-60 fps, <
 The media check needs ffprobe; if it is missing (e.g. a runner without ffmpeg) only the size/extension are checked
 and Instagram does the rest.
 """
-import json, os, shutil, subprocess
+import hashlib, json, os, shutil, subprocess
 
 import collab
 
@@ -150,15 +150,25 @@ def summary(info, size_bytes):
             f"{a.get('sample_rate') or ''} Hz, {size_bytes / 1048576:.1f} MB")
 
 
-def payload(m, base):
+def media_url(base, rel, root=None):
+    """Public URL of a manifest file; with root, ?v=<content hash> so a re-pushed file under the same name is never
+    fetched stale from Pages/CDN (Instagram once took the old reel.mp4 of a redone reel)."""
+    path = os.path.join(root, rel) if root else None
+    if path and os.path.exists(path):
+        with open(path, "rb") as f:
+            return f"{base}/{rel}?v={hashlib.sha256(f.read()).hexdigest()[:12]}"
+    return f"{base}/{rel}"
+
+
+def payload(m, base, root=None):
     """Container payload for POST /{ig-user-id}/media."""
-    p = {"media_type": "REELS", "video_url": f"{base}/{m['video']}", "caption": m["caption"]}
+    p = {"media_type": "REELS", "video_url": media_url(base, m["video"], root), "caption": m["caption"]}
     if m.get("trial"):
         p["trial_params"] = json.dumps({"graduation_strategy": m["trial"]})
     else:
         p["share_to_feed"] = "true" if m.get("share_to_feed", True) else "false"
     if m.get("cover"):
-        p["cover_url"] = f"{base}/{m['cover']}"
+        p["cover_url"] = media_url(base, m["cover"], root)
     elif "thumb_offset_ms" in m:
         p["thumb_offset"] = str(m["thumb_offset_ms"])
     if m.get("audio_name"):
