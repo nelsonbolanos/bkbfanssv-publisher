@@ -1,0 +1,142 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@academia_onfire_",
+   "@sivarsportsacademy",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@santanecosbasketballclub"
+  ],
+  "players": [
+   "@derian_valenzuelaa"
+  ],
+  "no_handle": [],
+  "leader": "Derian Valenzuela",
+  "value": "260",
+  "title": "CAMPEÓN DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@goriladeportess",
+   "@capitalinos503_bkb_club",
+   "@se7enbkbclub"
+  ],
+  "players": [],
+  "no_handle": [
+   "Cecam"
+  ],
+  "leader": "Emmanuel Herrera",
+  "value": "91",
+  "title": "REY DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@cojute_sub16",
+   "@academia_onfire_",
+   "@goriladeportess",
+   "@sansalvadorbc",
+   "@sivarsportsacademy"
+  ],
+  "players": [
+   "@jonathan_28855"
+  ],
+  "no_handle": [],
+  "leader": "Jonathan Rodríguez",
+  "value": "44",
+  "title": "REY DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@aml_bkb_club",
+   "@sivarsportsacademy",
+   "@cojute_sub16",
+   "@academia_onfire_"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Carlos García",
+  "value": "40",
+  "title": "REY DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@cojute_sub16",
+   "@capitalinos503_bkb_club",
+   "@goriladeportess",
+   "@santanecosbasketballclub"
+  ],
+  "players": [
+   "@gabrielitooo.11"
+  ],
+  "no_handle": [
+   "Masferrer"
+  ],
+  "leader": "Gabriel Gámez",
+  "value": "15",
+  "title": "REY DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@se7enbkbclub",
+   "@academia_onfire_",
+   "@santateclabkb",
+   "@sprtns_basketball_sv"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Mathías Doratt",
+  "value": "22",
+  "title": "REY DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@sivarsportsacademy",
+   "@academia_onfire_",
+   "@goriladeportess",
+   "@cojute_sub16"
+  ],
+  "players": [
+   "@coopertidwell_01"
+  ],
+  "no_handle": [],
+  "leader": "Cooper Tidwell",
+  "value": "237",
+  "title": "REY DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@capitalinos503_bkb_club",
+   "@c.s.f.a._agape",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "leader": "David Rodríguez",
+  "value": "29",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@goriladeportess",
+   "@c.s.f.a._agape",
+   "@sprtns_basketball_sv"
+  ],
+  "players": [],
+  "title": "DREAM TEAM DE LA JORNADA",
+  "no_handle": [
+   "Marcelo Rodríguez (handle sin confirmar)"
+  ]
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@goriladeportess",
+   "@c.s.f.a._agape",
+   "@sprtns_basketball_sv",
+   "@capitalinos503_bkb_club"
+  ],
+  "players": [],
+  "title": "TOP 10 DE LA JORNADA",
+  "no_handle": [
+   "Marcelo Rodríguez (handle sin confirmar)"
+  ]
+ }
+}
