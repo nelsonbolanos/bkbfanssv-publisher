@@ -1,0 +1,114 @@
+token account: bkbfanssv
+publishing quota: 25/50 used in the last 24 h, 25 left
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/01-points.mp4
+published stories/2026-12-15/u16f/01-points.mp4 media=18125012924581459 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/02-rebounds.mp4
+02-rebounds.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: merlin.beatriz18","fbtrace_id":"AvC-E_frAFDVZyOMtKwmdiu"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/02-rebounds.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/02-rebounds.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/02-rebounds.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/02-rebounds.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/02-rebounds.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/02-rebounds.mp4
+  02-rebounds.mp4: posted with 5 tags, without @merlin.beatriz18
+published stories/2026-12-15/u16f/02-rebounds.mp4 media=18143397115650005 tags=5 published WITHOUT @merlin.beatriz18 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/03-assists.mp4
+published stories/2026-12-15/u16f/03-assists.mp4 media=18040625396910288 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/04-steals.mp4
+published stories/2026-12-15/u16f/04-steals.mp4 media=18117140492150320 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/05-pointsThreeMade.mp4
+published stories/2026-12-15/u16f/05-pointsThreeMade.mp4 media=18151702477575260 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/06-blocks.mp4
+published stories/2026-12-15/u16f/06-blocks.mp4 media=18123049220065082 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/07-efficiency.mp4
+07-efficiency.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: merlin.beatriz18","fbtrace_id":"AYmUhnagsjvbC1AfI9OMPKK"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/07-efficiency.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/07-efficiency.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/07-efficiency.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/07-efficiency.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/07-efficiency.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/07-efficiency.mp4
+  07-efficiency.mp4: posted with 5 tags, without @merlin.beatriz18
+published stories/2026-12-15/u16f/07-efficiency.mp4 media=18207284860375710 tags=5 published WITHOUT @merlin.beatriz18 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/08-sixth.mp4
+published stories/2026-12-15/u16f/08-sixth.mp4 media=18132299155911748 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/09-dreamteam.mp4
+09-dreamteam.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: merlin.beatriz18, stefanypss","fbtrace_id":"AB-IF0xt86jTiNHfOiToVDe"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/09-dreamteam.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/09-dreamteam.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/09-dreamteam.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/09-dreamteam.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/09-dreamteam.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/09-dreamteam.mp4
+published stories/2026-12-15/u16f/09-dreamteam.mp4 media=17887155894534378 tags=0 published WITHOUT tags (tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid u)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+10-top10.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: merlin.beatriz18, stefanypss","fbtrace_id":"AtWFNG-bo8MQ_UC76LNGCri"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16f/10-top10.mp4
+published stories/2026-12-15/u16f/10-top10.mp4 media=17959329927315530 tags=0 published WITHOUT tags (tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid u)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/01-points.mp4
+01-points.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: derian_valenzuelaa","fbtrace_id":"AlWGdQa_CQvAy6ebtKBn9rA"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/01-points.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/01-points.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/01-points.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/01-points.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/01-points.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/01-points.mp4
+  01-points.mp4: posted with 5 tags, without @derian_valenzuelaa
+published stories/2026-12-15/u16m/01-points.mp4 media=18130885993678154 tags=5 published WITHOUT @derian_valenzuelaa (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/02-rebounds.mp4
+published stories/2026-12-15/u16m/02-rebounds.mp4 media=17880406482584312 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/03-assists.mp4
+published stories/2026-12-15/u16m/03-assists.mp4 media=18034010765876884 tags=6 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/04-steals.mp4
+published stories/2026-12-15/u16m/04-steals.mp4 media=17997374151082657 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/05-pointsThreeMade.mp4
+05-pointsThreeMade.mp4: container failed with tags (HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid username","error_user_msg":"The following user(s) cannot be accessed: gabrielitooo.11","fbtrace_id":"AfGxgQQBO4mVYvCvwIbW-VQ"}}); retrying
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/05-pointsThreeMade.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/05-pointsThreeMade.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/05-pointsThreeMade.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/05-pointsThreeMade.mp4
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/05-pointsThreeMade.mp4
+  05-pointsThreeMade.mp4: posted with 4 tags, without @gabrielitooo.11
+published stories/2026-12-15/u16m/05-pointsThreeMade.mp4 media=17893359135689246 tags=4 published WITHOUT @gabrielitooo.11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/06-blocks.mp4
+published stories/2026-12-15/u16m/06-blocks.mp4 media=18113113937262610 tags=4 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/07-efficiency.mp4
+published stories/2026-12-15/u16m/07-efficiency.mp4 media=17991938739102702 tags=5 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/08-sixth.mp4
+published stories/2026-12-15/u16m/08-sixth.mp4 media=18139084483759573 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/09-dreamteam.mp4
+published stories/2026-12-15/u16m/09-dreamteam.mp4 media=18044358248852438 tags=3 
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-15/u16m/10-top10.mp4
+published stories/2026-12-15/u16m/10-top10.mp4 media=18069649145540016 tags=4 
+quota after run: usage 25 / 50, published this run: 20
+
+SUMMARY
+  stories/2026-12-15/u16f/01-points.mp4: 3 tags 
+  stories/2026-12-15/u16f/02-rebounds.mp4: 5 tags published WITHOUT @merlin.beatriz18 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-15/u16f/03-assists.mp4: 3 tags 
+  stories/2026-12-15/u16f/04-steals.mp4: 3 tags 
+  stories/2026-12-15/u16f/05-pointsThreeMade.mp4: 3 tags 
+  stories/2026-12-15/u16f/06-blocks.mp4: 5 tags 
+  stories/2026-12-15/u16f/07-efficiency.mp4: 5 tags published WITHOUT @merlin.beatriz18 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-15/u16f/08-sixth.mp4: 3 tags 
+  stories/2026-12-15/u16f/09-dreamteam.mp4: 0 tags published WITHOUT tags (tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid u)
+  stories/2026-12-15/u16f/10-top10.mp4: 0 tags published WITHOUT tags (tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient":false,"error_user_title":"Cannot load user with a private profile or invalid u)
+  stories/2026-12-15/u16m/01-points.mp4: 5 tags published WITHOUT @derian_valenzuelaa (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-15/u16m/02-rebounds.mp4: 3 tags 
+  stories/2026-12-15/u16m/03-assists.mp4: 6 tags 
+  stories/2026-12-15/u16m/04-steals.mp4: 4 tags 
+  stories/2026-12-15/u16m/05-pointsThreeMade.mp4: 4 tags published WITHOUT @gabrielitooo.11 (Instagram rejected it: private or invalid; tag error: HTTP 400: {"error":{"message":"Invalid user id","type":"OAuthException","code":110,"error_subcode":2207018,"is_transient)
+  stories/2026-12-15/u16m/06-blocks.mp4: 4 tags 
+  stories/2026-12-15/u16m/07-efficiency.mp4: 5 tags 
+  stories/2026-12-15/u16m/08-sixth.mp4: 3 tags 
+  stories/2026-12-15/u16m/09-dreamteam.mp4: 3 tags 
+  stories/2026-12-15/u16m/10-top10.mp4: 4 tags 
