@@ -1,0 +1,131 @@
+{
+ "01-points.mp4": {
+  "handles": [
+   "@santateclabkb",
+   "@sub18.dragons",
+   "@adfusalmo",
+   "@sivarsportsacademy",
+   "@goriladeportess"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Jorge Barrientos",
+  "value": "166",
+  "title": "CAMPEÓN DE PUNTOS"
+ },
+ "02-rebounds.mp4": {
+  "handles": [
+   "@sprtns_basketball_sv",
+   "@bkb.elcambio",
+   "@lapazeste_u18",
+   "@nejapabc_",
+   "@adfusalmo"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Diego Rivas",
+  "value": "126",
+  "title": "REY DE LOS REBOTES"
+ },
+ "03-assists.mp4": {
+  "handles": [
+   "@bkb.elcambio",
+   "@sprtns_basketball_sv",
+   "@apgbulldogs_sv",
+   "@sansalvadorbc",
+   "@goriladeportess"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Carlos Cortez",
+  "value": "46",
+  "title": "REY DE LAS ASISTENCIAS"
+ },
+ "04-steals.mp4": {
+  "handles": [
+   "@goriladeportess",
+   "@sub18.dragons",
+   "@lapazeste_u18"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Mauricio Granados",
+  "value": "30",
+  "title": "REY DE LOS ROBOS"
+ },
+ "05-pointsThreeMade.mp4": {
+  "handles": [
+   "@adfusalmo",
+   "@nejapabc_",
+   "@apgbulldogs_sv"
+  ],
+  "players": [],
+  "no_handle": [
+   "Masferrer",
+   "San Salvador Sur"
+  ],
+  "leader": "Carlos Rodríguez",
+  "value": "18",
+  "title": "REY DE LOS TRIPLES"
+ },
+ "06-blocks.mp4": {
+  "handles": [
+   "@sivarsportsacademy",
+   "@sprtns_basketball_sv",
+   "@se7enbkbclub",
+   "@bkb.elcambio",
+   "@nejapabc_"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Fabricio Funes",
+  "value": "24",
+  "title": "REY DE LOS TAPONES"
+ },
+ "07-efficiency.mp4": {
+  "handles": [
+   "@sprtns_basketball_sv",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@sivarsportsacademy"
+  ],
+  "players": [],
+  "no_handle": [],
+  "leader": "Diego Rivas",
+  "value": "168",
+  "title": "REY DE LA EFICIENCIA"
+ },
+ "08-sixth.mp4": {
+  "handles": [
+   "@sansalvadorbc",
+   "@adfusalmo",
+   "@bkb.elcambio",
+   "@goriladeportess",
+   "@apgbulldogs_sv"
+  ],
+  "players": [],
+  "leader": "César Miranda",
+  "value": "19",
+  "title": "SEXTO REY"
+ },
+ "09-dreamteam.mp4": {
+  "handles": [
+   "@sivarsportsacademy",
+   "@goriladeportess",
+   "@santateclabkb"
+  ],
+  "players": [],
+  "title": "DREAM TEAM DE LA JORNADA"
+ },
+ "10-top10.mp4": {
+  "handles": [
+   "@sivarsportsacademy",
+   "@goriladeportess",
+   "@santateclabkb",
+   "@bkb.elcambio",
+   "@adfusalmo"
+  ],
+  "players": [],
+  "title": "TOP 10 DE LA JORNADA"
+ }
+}
