@@ -1,0 +1,14 @@
+token account: bkbfanssv
+publishing quota: 23/50 used in the last 24 h, 27 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-16/academias/01-mapa.jpg
+published stories/2026-12-16/academias/01-mapa.jpg media=17973918587966275 tags=0 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-16/academias/02-que.jpg
+published stories/2026-12-16/academias/02-que.jpg media=18663812638002823 tags=0 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-16/academias/03-quien.jpg
+published stories/2026-12-16/academias/03-quien.jpg media=18061909979802483 tags=0 
+quota after run: usage 25 / 50, published this run: 3
+
+SUMMARY
+  stories/2026-12-16/academias/01-mapa.jpg: 0 tags 
+  stories/2026-12-16/academias/02-que.jpg: 0 tags 
+  stories/2026-12-16/academias/03-quien.jpg: 0 tags 
