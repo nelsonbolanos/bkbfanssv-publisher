@@ -1,0 +1,23 @@
+token account: bkbfanssv
+publishing quota: 41/50 used in the last 24 h, 9 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-17/game-si13m2-2cf95761/01-post.jpg
+published stories/2026-12-17/game-si13m2-2cf95761/01-post.jpg media=18204147436387623 tags=0 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-17/game-si15m-53271a9d/01-post.jpg
+published stories/2026-12-17/game-si15m-53271a9d/01-post.jpg media=18122017052148822 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-17/game-si15m-5c8dd6e6/01-post.jpg
+published stories/2026-12-17/game-si15m-5c8dd6e6/01-post.jpg media=18355804045268487 tags=0 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-17/game-si19m-8accda1c/01-post.jpg
+published stories/2026-12-17/game-si19m-8accda1c/01-post.jpg media=17933632155426355 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-17/game-si19m-95b16d7f/01-post.jpg
+published stories/2026-12-17/game-si19m-95b16d7f/01-post.jpg media=18407163934161361 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-17/game-si23m-be0e3645/01-post.jpg
+published stories/2026-12-17/game-si23m-be0e3645/01-post.jpg media=18117359927272132 tags=0 
+quota after run: usage 46 / 50, published this run: 6
+
+SUMMARY
+  stories/2026-12-17/game-si13m2-2cf95761/01-post.jpg: 0 tags 
+  stories/2026-12-17/game-si15m-53271a9d/01-post.jpg: 1 tags 
+  stories/2026-12-17/game-si15m-5c8dd6e6/01-post.jpg: 0 tags 
+  stories/2026-12-17/game-si19m-8accda1c/01-post.jpg: 1 tags 
+  stories/2026-12-17/game-si19m-95b16d7f/01-post.jpg: 1 tags 
+  stories/2026-12-17/game-si23m-be0e3645/01-post.jpg: 0 tags 
