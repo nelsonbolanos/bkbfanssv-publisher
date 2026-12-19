@@ -1,0 +1,12 @@
+token account: bkbfanssv
+publishing quota: 48/50 used in the last 24 h, 2 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-19/anuncio-1h-a2af58eb/01-story.jpg
+published stories/2026-12-19/anuncio-1h-a2af58eb/01-story.jpg media=17936241456167266 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-19/game-si15m-0cba6e3b/01-post.jpg
+published stories/2026-12-19/game-si15m-0cba6e3b/01-post.jpg media=18452353543197049 tags=0 
+quota at stop: usage 48 / 50, published this run: 2
+QUOTA: quota reached for this window. Nothing is lost: the folders stay unpublished (no published.json entry) and the next run (any READY push or the daily schedule) continues when Instagram frees slots (24 h moving window).
+
+SUMMARY
+  stories/2026-12-19/anuncio-1h-a2af58eb/01-story.jpg: 1 tags 
+  stories/2026-12-19/game-si15m-0cba6e3b/01-post.jpg: 0 tags 
