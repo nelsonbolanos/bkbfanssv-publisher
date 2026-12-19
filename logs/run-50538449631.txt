@@ -1,0 +1,8 @@
+token account: bkbfanssv
+publishing quota: 49/50 used in the last 24 h, 1 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-19/game-si17f-66a6e2ac/01-post.jpg
+published stories/2026-12-19/game-si17f-66a6e2ac/01-post.jpg media=18052306499684791 tags=1 collaborators invited: santateclabkb
+quota after run: usage 49 / 50, published this run: 1
+
+SUMMARY
+  stories/2026-12-19/game-si17f-66a6e2ac/01-post.jpg: 1 tags collaborators invited: santateclabkb
