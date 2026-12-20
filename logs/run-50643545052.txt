@@ -1,0 +1,18 @@
+token account: bkbfanssv
+publishing quota: 46/50 used in the last 24 h, 4 left
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-20/game-si13f-b1df386c/01-post.jpg
+published stories/2026-12-20/game-si13f-b1df386c/01-post.jpg media=18136619164831285 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-20/game-si13f-c0f27140/01-post.jpg
+published stories/2026-12-20/game-si13f-c0f27140/01-post.jpg media=18115351103206901 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-20/game-si13m-4d2d74ba/01-post.jpg
+published stories/2026-12-20/game-si13m-4d2d74ba/01-post.jpg media=18151220731589586 tags=1 
+  public OK (image/jpeg): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2026-12-20/game-si13m-ebfea199/01-post.jpg
+published stories/2026-12-20/game-si13m-ebfea199/01-post.jpg media=18158281648543661 tags=0 
+quota at stop: usage 49 / 50, published this run: 4
+QUOTA: quota reached for this window. Nothing is lost: the folders stay unpublished (no published.json entry) and the next run (any READY push or the daily schedule) continues when Instagram frees slots (24 h moving window).
+
+SUMMARY
+  stories/2026-12-20/game-si13f-b1df386c/01-post.jpg: 1 tags 
+  stories/2026-12-20/game-si13f-c0f27140/01-post.jpg: 1 tags 
+  stories/2026-12-20/game-si13m-4d2d74ba/01-post.jpg: 1 tags 
+  stories/2026-12-20/game-si13m-ebfea199/01-post.jpg: 0 tags 
