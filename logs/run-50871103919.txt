@@ -1,0 +1,5 @@
+video: 49.0 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, waiting for Instagram to process the video
+published reel media id: 18046084295849565
+API calls used: 8
