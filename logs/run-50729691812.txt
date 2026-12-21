@@ -1,0 +1,15 @@
+video: 44.8 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, waiting for Instagram to process the video
+published reel media id: 17993448759105354
+API calls used: 11
+video: 41.2 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, waiting for Instagram to process the video
+published reel media id: 17984435706131037
+API calls used: 7
+video: 48.3 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel container created, waiting for Instagram to process the video
+published reel media id: 18082851212765579
+API calls used: 10
