@@ -213,6 +213,11 @@ def publish_reel(m):
         wait_public(p["cover_url"], tries=60, local=os.path.join(root, m["cover"]))
     print("reel media publicly reachable")
     r = create_container(p)
+    web_tags = []   # as for slides: a private tagged account -> reel goes out without tags, tagged later by the web
+    if "_error" in r and "2207018" in r["_error"] and "user_tags" in p:
+        print("reel: a tagged account is private; creating it without tags (tags kept for the web pass)")
+        web_tags.append({"file": m["video"], "tags": json.loads(p.pop("user_tags"))})
+        r = create_container(p)
     if "_error" in r:
         sys.exit(f"reel container failed: {r['_error']}")
     cid = r["id"]
@@ -221,8 +226,8 @@ def publish_reel(m):
     wait_finished(cid, tries=60, first_wait=20)   # video processing: up to ~10 min, polled every 10 s
     media = call("POST", f"{UID}/media_publish", {"creation_id": cid})["id"]
     print("published reel media id:", media)
-    json.dump({"media_id": media, "kind": "reel", "trial": m.get("trial"), "at": time.strftime("%Y-%m-%d %H:%M"), "tags": len(m.get("tags", [])),
-               **collab_log(p)}, open(LOG, "w"), indent=1)
+    json.dump({"media_id": media, "kind": "reel", "trial": m.get("trial"), "at": time.strftime("%Y-%m-%d %H:%M"), "tags": 0 if web_tags else len(m.get("tags", [])),
+               **({"web_tags_pending": web_tags} if web_tags else {}), **collab_log(p)}, open(LOG, "w"), indent=1)
     if COLLAB_NOTE:
         print(f"SUMMARY: reel published WITHOUT collaborators ({COLLAB_NOTE})")
     print(f"API calls used: {CALLS}")
