@@ -1,0 +1,6 @@
+video: 33.2 MB (ffprobe not available: codecs/duration not checked)
+reel media publicly reachable
+reel: a tagged account is private; creating it without tags (tags kept for the web pass)
+reel container created, waiting for Instagram to process the video
+published reel media id: 18425090374082151
+API calls used: 7
