@@ -1,0 +1,67 @@
+{
+ "media_id": "17922419496557229",
+ "at": "2026-12-31 00:01",
+ "tags": 3,
+ "web_tags_pending": [
+  {
+   "file": "images/quinteto-ideal-lmbf-clausura-2026/quinteto-ideal-lmbf-clausura-2026-01.jpg",
+   "tags": [
+    {
+     "username": "imder.bkb.ss.fans",
+     "x": 0.217,
+     "y": 0.419
+    },
+    {
+     "username": "sansalvadorbc",
+     "x": 0.257,
+     "y": 0.419
+    },
+    {
+     "username": "lmmr_bkb",
+     "x": 0.15,
+     "y": 0.656
+    },
+    {
+     "username": "santa_anab.c_oficial",
+     "x": 0.613,
+     "y": 0.656
+    },
+    {
+     "username": "lmbf.elsalvador",
+     "x": 0.5,
+     "y": 0.203
+    }
+   ]
+  },
+  {
+   "file": "images/quinteto-ideal-lmbf-clausura-2026/quinteto-ideal-lmbf-clausura-2026-02.jpg",
+   "tags": [
+    {
+     "username": "imder.bkb.ss.fans",
+     "x": 0.364,
+     "y": 0.3
+    },
+    {
+     "username": "sansalvadorbc",
+     "x": 0.364,
+     "y": 0.37
+    }
+   ]
+  },
+  {
+   "file": "images/quinteto-ideal-lmbf-clausura-2026/quinteto-ideal-lmbf-clausura-2026-06.jpg",
+   "tags": [
+    {
+     "username": "imder.bkb.ss.fans",
+     "x": 0.364,
+     "y": 0.3
+    },
+    {
+     "username": "sansalvadorbc",
+     "x": 0.364,
+     "y": 0.37
+    }
+   ]
+  }
+ ]
+}
