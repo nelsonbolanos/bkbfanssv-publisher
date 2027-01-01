@@ -1,0 +1,8 @@
+token account: bkbfanssv
+publishing quota: 1/50 used in the last 24 h, 49 left
+  public OK (video/mp4): https://nelsonbolanos.github.io/bkbfanssv-publisher/stories/2027-01-01/quinteto-ideal-21m-apertura-2026/01-story.mp4
+published stories/2027-01-01/quinteto-ideal-21m-apertura-2026/01-story.mp4 media=17889389118629384 tags=4 
+quota after run: usage 1 / 50, published this run: 1
+
+SUMMARY
+  stories/2027-01-01/quinteto-ideal-21m-apertura-2026/01-story.mp4: 4 tags 
