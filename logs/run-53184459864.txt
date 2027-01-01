@@ -1,0 +1,11 @@
+all slides publicly reachable
+slide 1/8 created
+slide 2/8 created
+slide 3/8 created
+slide 4/8 created
+slide 5/8 created
+slide 6/8 created
+slide 7/8 created
+slide 8/8 created
+published media id: 17949148464382455
+API calls used: 11
